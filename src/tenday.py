@@ -131,8 +131,18 @@ TENDAY = [
                 "一半的出口和486亿美元的贸易顺差，都靠半导体这一个品类。与此同时，能源进口增长69.0%；原油进口数量下降0.4%，单价却上涨73.0%。现在应当分别测算：存储价格回落时销售和汇率假设如何变化，以及上涨的成本能在多大程度上转嫁到售价。"
             ]
         },
-        # 이번 호에는 "judgment" 를 넣지 않았다: 원장이 초안의 판단 문장에 답하지 않아 빼고 올렸다(2026-12-02).
-        # 그래서 "example" 의 verdict 는 판단이 아니라 이번 호 요지다.
+        "judgment": {
+            "text": {
+                "ko": "11월 대중 수출이 처음 300억 달러를 넘은 것은 중국 내수 회복이 아니라 반도체 때문이며, 반도체를 뺀 대중 수출은 반도체를 뺀 전체 수출보다 느리게 늘었다.",
+                "en": "Korea's exports to China passed $30bn for the first time in November because of chips, not because Chinese domestic demand recovered, and exports to China excluding chips grew more slowly than total exports excluding chips.",
+                "zh": "11月韩国对华出口首次突破300亿美元，靠的是半导体，而不是中国内需回暖；剔除半导体的对华出口增速低于剔除半导体的整体出口。"
+            },
+            "invalid": {
+                "ko": "12월 15일 무렵 나오는 관세청 11월 확정 통계에서 반도체를 뺀 대중 수출 증가율이 반도체를 뺀 전체 수출 증가율보다 높으면 이 판단을 거둔다.",
+                "en": "We withdraw this judgment if the final customs data for November, due around 15 December, show exports to China excluding chips growing faster than total exports excluding chips.",
+                "zh": "若12月15日前后公布的关税厅11月确定统计显示，剔除半导体的对华出口增速高于剔除半导体的整体出口，则撤回这一判断。"
+            }
+        },
         "example": {
             "stats": [
                 [
@@ -153,9 +163,9 @@ TENDAY = [
                 ]
             ],
             "verdict": {
-                "ko": "반도체를 뺀 대중 수출은 12월 확정 통계로 확인",
-                "en": "exports to China excluding chips: to be checked in the final December data",
-                "zh": "剔除半导体的对华出口，待12月确定统计核实"
+                "ko": "중국 내수 회복이 아니라 반도체가 만든 기록",
+                "en": "a chip record, not a recovery in Chinese demand",
+                "zh": "是半导体创造的纪录，而非中国内需回暖"
             }
         },
         "exec_q": {
@@ -174,17 +184,17 @@ TENDAY = [
         },
         "next": {
             "ko": [
-                "12월 15일 무렵 관세청 11월 확정 통계에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출(약 35%)보다 빠르게 늘었는지.",
+                "12월 15일 무렵 관세청 11월 확정 통계에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출(약 35%)보다 빠르게 늘었는지. 이번 판단의 무효화 조건입니다.",
                 "12월 중순 무렵 한국은행 11월 수출물가·무역지수에서 D램 가격과 수출물량이 함께 오르는지, 낸드 고정가격이 12월에도 내리는지",
                 "12월 11일 무렵 관세청 12월 1~10일 통계에서 대중 수출 증가율과 반도체 비중이 이어지는지"
             ],
             "en": [
-                "Whether exports to China excluding chips grew faster than total exports excluding chips (about 35%) in the final customs data for November, due around 15 December.",
+                "Whether exports to China excluding chips grew faster than total exports excluding chips (about 35%) in the final customs data for November, due around 15 December. This is the invalidation condition of this issue's judgment.",
                 "Whether DRAM prices and export volumes rise together in the Bank of Korea's November export price and trade indexes, due around mid-December, and whether the NAND contract price falls again in December",
                 "Whether growth in exports to China and the chip share hold in the customs release for 1–10 December, due around 11 December"
             ],
             "zh": [
-                "12月15日前后公布的关税厅11月确定统计中，剔除半导体的对华出口增速是否快于剔除半导体的整体出口（约35%）。",
+                "12月15日前后公布的关税厅11月确定统计中，剔除半导体的对华出口增速是否快于剔除半导体的整体出口（约35%）。这是本期判断的失效条件。",
                 "12月中旬前后韩国银行11月出口物价与贸易指数中，DRAM价格与出口数量是否同步上升，以及NAND合约价12月是否继续回落",
                 "12月11日前后关税厅12月1至10日统计中，对华出口增速和半导体占比能否延续"
             ]
