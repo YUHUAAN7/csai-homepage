@@ -36,12 +36,208 @@
 """
 
 NEXT_ISSUE = {
-    "ko": "2026년 11월 월간 통계가 발표되는 날(12월 1일)",
-    "en": "The day the figures for November 2026 are released (1 December)",
-    "zh": "2026年11月月度统计发布之日（12月1日）"
+    "ko": "2026년 12월 1~10일 통계가 발표되는 날(12월 11일 무렵)",
+    "en": "The day the figures for 1–10 December 2026 are released (around 11 December)",
+    "zh": "2026年12月1至10日统计发布之日（12月11日前后）"
 }
 
 TENDAY = [
+    {
+        "id": "2026-11-30",
+        "asof": "2026-12-01",
+        "period": {
+            "ko": "2026년 11월 월간 통계",
+            "en": "November 2026",
+            "zh": "2026年11月全月"
+        },
+        "title": {
+            "ko": "11월 대중 수출 첫 300억 달러. 적어도 약 60%는 반도체다",
+            "en": "Exports to China passed $30bn for the first time in November. At least about 60% of that is chips",
+            "zh": "11月对华出口首破300亿美元，其中至少约六成是半导体"
+        },
+        "basis": {
+            "ko": "기준일 2026년 12월 1일 · 산업통상부 2026년 11월 수출입 동향(12월 1일 발표)",
+            "en": "As of 1 December 2026 · Korea's trade ministry release for November 2026 (published 1 December)",
+            "zh": "基准日：2026年12月1日 · 韩国产业通商部《2026年11月进出口动向》（12月1日发布）"
+        },
+        "points": {
+            "ko": [
+                "11월 대중 수출은 306.2억 달러로 1년 전보다 154.3% 늘어 처음으로 월 300억 달러를 넘었습니다. 그런데 1~25일 대중 반도체 수출만 183억 달러(+352%)입니다. 적어도 약 60%가 반도체입니다(CSAI 계산).",
+                "전체 수출은 1,216.4억 달러(+100.2%)로 월간 역대 최대입니다. 반도체 비중은 51.8%로, 월간으로 처음 절반을 넘었습니다. 늘어난 수출의 약 75%가 반도체입니다(CSAI 계산).",
+                "반도체를 뺀 전체 수출은 약 35% 늘었습니다. 반도체를 뺀 대중 수출은 이보다 느리게 는 것으로 보이지만(어림 약 24%, CSAI 계산), 나라별 품목 통계가 1~25일 기준이라 확정하지 못했습니다. 12월 15일 무렵 관세청 확정 통계로 확인하겠습니다."
+            ],
+            "en": [
+                "Korea's exports to China in November were $30.62bn, up 154.3% from a year earlier and above $30bn in a month for the first time. But chip exports to China in 1–25 November alone were $18.3bn (+352%). At least about 60% is chips (CSAI arithmetic).",
+                "Total exports were $121.64bn (+100.2%), a monthly record. Chips made up 51.8% of exports, above half for the first time in a month. About 75% of the export gain was chips (CSAI arithmetic).",
+                "Total exports excluding chips rose about 35%. Exports to China excluding chips appear to have grown more slowly (roughly 24%, CSAI arithmetic), but product figures by country cover only 1–25 November, so we could not confirm this. We will check it against the final customs data due around 15 December."
+            ],
+            "zh": [
+                "11月韩国对华出口为306.2亿美元，同比增长154.3%，单月首次突破300亿美元。但仅11月1日至25日的对华半导体出口就达183亿美元（+352%），至少约60%是半导体（CSAI测算）。",
+                "出口总额为1,216.4亿美元（+100.2%），创单月历史新高。半导体占比为51.8%，单月首次超过一半。出口增量中约75%来自半导体（CSAI测算）。",
+                "剔除半导体的整体出口增长约35%。剔除半导体的对华出口增速看来低于这一水平（估算约24%，CSAI测算），但分国别的品类统计只到25日，尚无法确认，将以12月15日前后公布的关税厅确定统计核实。"
+            ]
+        },
+        "numbers": {
+            "ko": [
+                "전체 수출 1,216.4억 달러(+100.2%). 월간 역대 최대. 조업일수 23.0일(작년 22.5일), 일평균 52.9억 달러(+96%)",
+                "반도체 629.8억 달러(+264.9%), 비중 51.8%. 컴퓨터 71.3억 달러(+410.3%), 석유화학 42.6억 달러(+36.8%), 자동차 62.3억 달러(-2.8%)",
+                "대중 306.2억 달러(+154.3%), 대미 262.2억 달러(+153.3%), 아세안 223.5억 달러(+114.3%), 유럽연합 66.4억 달러(+24.4%). 1~25일 기준 대중 반도체 183억 달러(+352%), 대미 반도체 101억 달러(+795%)",
+                "수입 730.3억 달러(+42.4%), 무역수지 486.1억 달러 흑자. 1~11월 누계 수출 1조 518억 달러(약 +64%), 무역수지 3,436억 달러 흑자",
+                "CSAI 계산: 반도체를 뺀 수출 약 587억 달러, 약 35% 증가(일평균 약 32%). 반도체와 컴퓨터를 함께 빼면 약 22%. 대중 비중 약 25%, 대미 약 22%(반올림된 공표치로 계산한 어림값)"
+            ],
+            "en": [
+                "Total exports $121.64bn (+100.2%), a monthly record. 23.0 working days (22.5 last year); daily average $5.29bn (+96%)",
+                "Chips $62.98bn (+264.9%), 51.8% of exports. Computers $7.13bn (+410.3%), petrochemicals $4.26bn (+36.8%), cars $6.23bn (-2.8%)",
+                "To China $30.62bn (+154.3%); to the US $26.22bn (+153.3%); to ASEAN $22.35bn (+114.3%); to the EU $6.64bn (+24.4%). In 1–25 November, chips to China $18.3bn (+352%) and chips to the US $10.1bn (+795%)",
+                "Imports $73.03bn (+42.4%), trade surplus $48.61bn. Exports for January–November $1,051.8bn (up about 64%), trade surplus $343.6bn",
+                "CSAI arithmetic: exports excluding chips about $58.7bn, up about 35% (about 32% on a daily-average basis); excluding chips and computers, about 22%. China about 25% of exports, the US about 22% (approximations from rounded published figures)"
+            ],
+            "zh": [
+                "出口总额1,216.4亿美元（+100.2%），创单月历史新高；工作日23.0天（去年22.5天），日均52.9亿美元（+96%）",
+                "半导体629.8亿美元（+264.9%），占比51.8%；计算机71.3亿美元（+410.3%），石化42.6亿美元（+36.8%），汽车62.3亿美元（-2.8%）",
+                "对华306.2亿美元（+154.3%），对美262.2亿美元（+153.3%），对东盟223.5亿美元（+114.3%），对欧盟66.4亿美元（+24.4%）；1日至25日对华半导体183亿美元（+352%），对美半导体101亿美元（+795%）",
+                "进口730.3亿美元（+42.4%），贸易顺差486.1亿美元；1至11月累计出口10,518亿美元（约+64%），贸易顺差3,436亿美元",
+                "CSAI测算：剔除半导体的出口约587亿美元，同比增长约35%（按日均计算约32%）；同时剔除半导体和计算机则约22%；对华占比约25%，对美约22%（依据四舍五入后的公布数据估算）"
+            ]
+        },
+        "reading": {
+            "ko": [
+                "산업통상부 월간 발표의 나라별 품목 숫자는 1~25일 기준이고 26~30일 실적이 빠져 있습니다. 그래서 ‘반도체를 뺀 대중 수출’은 범위로만 계산했습니다. 26~30일의 대중 반도체 증가율이 1~25일과 같다고 보면, 이 닷새 동안 약 22억 달러 넘게 나갔을 때 증가율은 반도체를 뺀 전체 수출(약 35%)보다 낮습니다. 조업일수에 비례해 어림하면 약 24%입니다(CSAI 계산, 어림값). 수출은 월말에 몰리는 편이라 실제는 더 낮을 가능성이 큽니다.",
+                "통계는 금액입니다. 석유화학 수출액은 36.8% 늘었지만 물량은 3.7% 줄었고 단가가 42.1% 올랐습니다. 석유화학은 중국 비중이 큰 품목입니다. D램 고정거래가격(DDR5 16Gb)은 11월 51달러로 올해 중반보다 높고, 낸드(128Gb)는 10월 30.6달러에서 11월 28.2달러로 내렸습니다. 조업일수는 0.5일 많았지만 일평균으로도 96% 늘었고, 작년 11월 수출도 8.4% 늘었으니 기저효과도 아닙니다.",
+                "반대 방향을 가리키는 내용도 있습니다. 산업통상부는 대중 수출이 는 요인으로 반도체·컴퓨터와 함께 농수산식품·화장품·생활용품 같은 소비재의 호조를 들었습니다. 다만 금액은 작습니다. 화장품 수출은 모든 나라를 합쳐 14.5억 달러, 농수산식품은 11.9억 달러입니다."
+            ],
+            "en": [
+                "In the ministry's monthly release, product figures by country cover 1–25 November and leave out the last five days. So we could give only a range for exports to China excluding chips. Assume chip exports to China grew at the same rate in 26–30 November as in 1–25 November. Then, if more than about $2.2bn of chips went to China in those five days, growth was below that of total exports excluding chips (about 35%). Scaled by working days, it is about 24% (CSAI arithmetic, an approximation). Exports tend to bunch at the end of the month, so the real figure is probably lower.",
+                "The figures are values. Petrochemical exports rose 36.8% in value, but volume fell 3.7% and unit prices rose 42.1%. China is a large market for petrochemicals. The DRAM contract price (DDR5 16Gb) was $51 in November, higher than in mid-year, while the NAND price (128Gb) fell from $30.6 in October to $28.2. There was half a working day more than last year, but the daily average still rose 96%, and exports last November rose 8.4%, so this is not a low base either.",
+                "Some evidence points the other way. The ministry said consumer goods such as agri-food products, cosmetics and household goods also did well in China, alongside chips and computers. But the amounts are small. Cosmetics exports to all countries were $1.45bn, and agri-food exports $1.19bn."
+            ],
+            "zh": [
+                "产业通商部月度发布中，分国别的品类数字只统计到25日，不含26日至30日。因此“剔除半导体的对华出口”只能算出区间。假设26日至30日对华半导体出口的增速与1日至25日相同，只要这五天的出口超过约22亿美元，其增速就低于剔除半导体的整体出口（约35%）。按工作日比例估算约为24%（CSAI测算，估算值）。出口往往集中在月末，实际数值很可能更低。",
+                "统计的是金额。石化出口额增长36.8%，但数量下降3.7%，单价上涨42.1%。石化是对华占比较高的品类。DRAM合约价（DDR5 16Gb）11月为51美元，高于年中水平；NAND（128Gb）则由10月的30.6美元降至11月的28.2美元。工作日比去年多0.5天，但日均出口仍增长96%；去年11月出口也增长8.4%，因此也不是低基数效应。",
+                "也有方向相反的迹象。产业通商部在说明对华出口增长时，除半导体和计算机外，还提到农水产食品、化妆品、生活用品等消费品表现良好。不过金额很小：化妆品对所有国家的出口合计14.5亿美元，农水产食品为11.9亿美元。"
+            ]
+        },
+        "korea": {
+            "ko": [
+                "‘대중 수출 300억 달러’는 반도체의 기록입니다. 석유화학처럼 금액은 늘고 물량은 준 품목도 있습니다. 반도체 밖 기업이 내년 대중 매출 계획을 수출 총액에 맞춰 잡으면 실제 주문보다 앞서 갈 수 있습니다. 가동률, 재고, 채용은 자기 품목의 주문 물량으로 정해야 합니다. 산업통상부 장관도 반도체 밖 품목의 경쟁력 강화를 과제로 꼽았습니다.",
+                "수출의 절반과 무역흑자 486억 달러가 반도체 한 품목에 기대고 있습니다. 한편 에너지 수입은 69.0% 늘었고, 원유는 물량이 0.4% 줄었는데 단가가 73.0% 올랐습니다. 메모리 가격이 꺾일 때 매출과 환율 가정이 어떻게 바뀌는지, 오른 원가를 판매가에 얼마나 옮길 수 있는지 따로 계산해 둘 때입니다."
+            ],
+            "en": [
+                "The $30bn record in exports to China is a chip record. In some products, such as petrochemicals, value rose while volume fell. A company outside chips that sets next year's China sales plan by total exports may run ahead of its real orders. Operating rates, inventory and hiring should follow order volumes for its own products. The trade minister also named stronger competitiveness outside chips as a task ahead.",
+                "Half of all exports and a $48.6bn trade surplus now rest on one product. Meanwhile energy imports rose 69.0%; crude oil volume fell 0.4% while its unit price rose 73.0%. This is the time to work out separately how sales and exchange-rate assumptions change if memory prices turn, and how much of the higher cost can be passed on to selling prices."
+            ],
+            "zh": [
+                "“对华出口300亿美元”是半导体的纪录。像石化这样金额增加、数量减少的品类也存在。半导体以外的企业如果按出口总额来定明年的对华销售计划，可能会走在实际订单前面。开工率、库存和招聘应当依据本企业产品的订单数量来定。产业通商部长官也把提升半导体以外品类的竞争力列为今后的课题。",
+                "一半的出口和486亿美元的贸易顺差，都靠半导体这一个品类。与此同时，能源进口增长69.0%；原油进口数量下降0.4%，单价却上涨73.0%。现在应当分别测算：存储价格回落时销售和汇率假设如何变化，以及上涨的成本能在多大程度上转嫁到售价。"
+            ]
+        },
+        # 이번 호에는 "judgment" 를 넣지 않았다: 원장이 초안의 판단 문장에 답하지 않아 빼고 올렸다(2026-12-02).
+        # 그래서 "example" 의 verdict 는 판단이 아니라 이번 호 요지다.
+        "example": {
+            "stats": [
+                [
+                    "+154.3%",
+                    {
+                        "ko": "11월 대중 수출 증가",
+                        "en": "exports to China in November",
+                        "zh": "11月对华出口增长"
+                    }
+                ],
+                [
+                    "60%",
+                    {
+                        "ko": "대중 수출 중 반도체 비중(적어도)",
+                        "en": "of exports to China are chips, at least",
+                        "zh": "对华出口中半导体占比（至少）"
+                    }
+                ]
+            ],
+            "verdict": {
+                "ko": "반도체를 뺀 대중 수출은 12월 확정 통계로 확인",
+                "en": "exports to China excluding chips: to be checked in the final December data",
+                "zh": "剔除半导体的对华出口，待12月确定统计核实"
+            }
+        },
+        "exec_q": {
+            "ko": [
+                "내년 사업계획의 대중 매출 목표는 ‘대중 수출 300억 달러’라는 총액을 보고 잡았는가, 우리 품목의 주문 물량을 보고 잡았는가?",
+                "메모리 가격이 내려 수출과 무역흑자가 줄어드는 경우를 내년 환율·자금 계획에 넣어 두었는가?"
+            ],
+            "en": [
+                "Is next year's China sales target based on the $30bn total for exports to China, or on order volumes for your own products?",
+                "Does next year's exchange-rate and funding plan include a case in which memory prices fall and exports and the trade surplus shrink?"
+            ],
+            "zh": [
+                "贵公司明年的对华销售目标，是依据“对华出口300亿美元”这一总额制定的，还是依据本公司产品的订单数量制定的？",
+                "明年的汇率和资金计划中，是否考虑了存储价格回落、出口和贸易顺差随之减少的情形？"
+            ]
+        },
+        "next": {
+            "ko": [
+                "12월 15일 무렵 관세청 11월 확정 통계에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출(약 35%)보다 빠르게 늘었는지.",
+                "12월 중순 무렵 한국은행 11월 수출물가·무역지수에서 D램 가격과 수출물량이 함께 오르는지, 낸드 고정가격이 12월에도 내리는지",
+                "12월 11일 무렵 관세청 12월 1~10일 통계에서 대중 수출 증가율과 반도체 비중이 이어지는지"
+            ],
+            "en": [
+                "Whether exports to China excluding chips grew faster than total exports excluding chips (about 35%) in the final customs data for November, due around 15 December.",
+                "Whether DRAM prices and export volumes rise together in the Bank of Korea's November export price and trade indexes, due around mid-December, and whether the NAND contract price falls again in December",
+                "Whether growth in exports to China and the chip share hold in the customs release for 1–10 December, due around 11 December"
+            ],
+            "zh": [
+                "12月15日前后公布的关税厅11月确定统计中，剔除半导体的对华出口增速是否快于剔除半导体的整体出口（约35%）。",
+                "12月中旬前后韩国银行11月出口物价与贸易指数中，DRAM价格与出口数量是否同步上升，以及NAND合约价12月是否继续回落",
+                "12月11日前后关税厅12月1至10日统计中，对华出口增速和半导体占比能否延续"
+            ]
+        },
+        "sources": [
+            [
+                "The Korea Times",
+                "https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales"
+            ],
+            [
+                "글로벌이코노믹",
+                "https://www.g-enews.com/article/Industry/2026/12/20261201105123674827fa31d75c_1"
+            ],
+            [
+                "뉴시스(뉴스통 게재)",
+                "https://www.newstong.co.kr/view3.aspx?seq=14852265"
+            ],
+            [
+                "헤럴드경제",
+                "https://biz.heraldcorp.com/article/10955002"
+            ],
+            [
+                "아주프레스",
+                "https://www.ajupress.com/view/20261201100229277"
+            ],
+            [
+                "지디넷코리아",
+                "https://zdnet.co.kr/view/?no=20261201113151"
+            ],
+            [
+                "파이낸셜뉴스",
+                "https://www.fnnews.com/news/202612010903219420"
+            ],
+            [
+                "산업통상부 2026년 10월 수출입 동향",
+                "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/4b9e478693e904949a18e5ab0b8307e4/9a9db098b587ee18b321c826f3707a49"
+            ],
+            [
+                "산업통상부 2025년 11월 수출입 동향",
+                "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171276/view"
+            ]
+        ],
+        "source_pre": {
+            "ko": "산업통상부 2026년 11월 수출입 동향(2026.12.1)을 전한 보도와 산업통상부의 지난 발표 자료: ",
+            "en": "Reports of the trade ministry's November 2026 release (1 Dec 2026), and earlier ministry releases: ",
+            "zh": "转引韩国产业通商部2026年11月进出口动向（2026.12.1）的报道及该部此前发布的资料："
+        },
+        "source_post": {
+            "ko": ". 비중, 반도체 제외 수치, 대중 수출 중 반도체 비중과 증가율 범위는 CSAI 계산입니다.",
+            "en": ". Shares, ex-chip figures, the chip share of exports to China and the growth range are CSAI arithmetic.",
+            "zh": "。占比、剔除半导体的数值、对华出口中半导体占比及增速区间为CSAI测算。"
+        }
+    },
     {
         "id": "2026-11-20",
         "asof": "2026-11-23",
