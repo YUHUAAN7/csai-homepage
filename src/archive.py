@@ -113,9 +113,9 @@ JUDGMENTS = [
         "status": "open",
         # 2026-12-04 원장 결정: 관세청 11월 확정 통계(12월 15일 무렵)를 본 뒤 확정한다. 그때 status 와 result 를 확정 문구로 바꾼다.
         "result": {
-            "ko": "잠정: 판단을 유지합니다. 12월 1일 월간 통계는 나라별 품목 숫자가 1~25일 기준이라 무효화 조건을 직접 재지 못했습니다. 어림으로는 반도체를 뺀 대중 수출(약 24%, CSAI 계산)이 반도체를 뺀 전체 수출(약 35%)보다 느리게 늘었습니다. 12월 15일 무렵 나오는 관세청 11월 확정 통계로 확인한 뒤 확정합니다.",
-            "en": "Provisional: the judgment stands. In the monthly release of 1 December, product figures by country cover only 1–25 November, so the invalidation condition could not be measured directly. On our approximation, exports to China excluding chips (about 24%, CSAI arithmetic) grew more slowly than total exports excluding chips (about 35%). We will confirm the result against the final customs data for November, due around 15 December.",
-            "zh": "暂定：维持这一判断。12月1日的月度统计中，分国别的品类数据只到11月25日，无法直接检验失效条件。按估算，剔除半导体的对华出口（约24%，CSAI测算）增速低于剔除半导体的整体出口（约35%）。将以12月15日前后公布的关税厅11月确定统计核实后再作最终评定。",
+            "ko": "잠정: 판단을 유지합니다. 산업통상부 발표 원문으로 11월 1~25일을 직접 쟀습니다. 반도체를 뺀 대중 수출은 19.1% 늘어, 같은 기간 반도체를 뺀 전체 수출(31.9%)보다 느렸습니다(CSAI 계산). 26~30일의 대중 반도체 금액은 아직 발표되지 않아, 월 전체는 12월 15일 무렵 나오는 관세청 11월 확정 통계로 확인한 뒤 확정합니다.",
+            "en": "Provisional: the judgment stands. We measured 1–25 November directly from the trade ministry's release: exports to China excluding chips rose 19.1%, more slowly than total exports excluding chips over the same days (31.9%; CSAI arithmetic). Chip exports to China for 26–30 November have not been published, so we will confirm the full month against the final customs data for November, due around 15 December.",
+            "zh": "暂定：维持这一判断。依据产业通商部发布的原始数据，我们直接测算了11月1日至25日：剔除半导体的对华出口增长19.1%，低于同期剔除半导体的整体出口（31.9%，CSAI测算）。26日至30日的对华半导体金额尚未公布，全月情况将以12月15日前后公布的关税厅11月确定统计核实后再作最终评定。",
         },
         "reviewed": "2026-12-04",
     },
