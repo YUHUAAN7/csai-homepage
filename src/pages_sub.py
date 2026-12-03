@@ -559,25 +559,30 @@ def news():
     title = L("뉴스·자료", "News & Insights", "新闻与资料")
     lede = L("연구원 소식, 언론·영상, 연구소장의 판단과 자료를 한곳에 모읍니다.", "Institute news, media, the Director's judgments and publications in one place.", "研究院动态、媒体与视频、所长观点及资料汇集于此。")
     b = page_hero("news", "NEWS & INSIGHTS", title, lede)
-    ev_q = L(["AI가 바꾸는 세상에서, 부는 어디로 이동할까요?", "비트코인과 스테이블코인, 무엇을 알고 접근해야 할까요? (해킹·피싱 예방 수칙 포함)", "미국 AI 기업과 빅테크는 왜 크게 오르고 내릴까요?",
-              "월급이 멈춘 뒤에도 생활을 이어갈 현금흐름은 어떻게 준비할까요?", "나의 ‘부의 곡선’은 지금 어디쯤 와 있을까요?"],
-             ["In a world reshaped by AI, where is wealth moving?", "Bitcoin and stablecoins: what to know first (including protection against hacking and phishing)", "Why do US AI companies and big tech swing so sharply?",
-              "How to prepare cash flow that lasts after the salary stops", "Where are you now on your own curve of wealth?"],
-             ["在AI改变的世界里，财富流向何处？", "比特币与稳定币：入门须知（含防黑客与防钓鱼要点）", "美国AI企业与科技巨头为何大起大落？",
-              "工资停止之后，如何准备维持生活的现金流？", "你的“财富曲线”现在走到了哪里？"])
-    ev_card = ('<article class="card" id="event-2026-11-22" style="margin-top:28px"><div class="num">' + L("공지 · 2026년 11월 22일(일)", "NOTICE · Sunday 22 November 2026", "公告 · 2026年11月22日（周日）") + "</div>"
-               + "<h3>" + L("「부의 곡선」 출간 기념 무료 강연 & 저자 사인회", "The Curve of Wealth: free talk and book signing", "《财富曲线》出版纪念免费讲座与签售会") + "</h3>"
-               + "<p>" + L("“나는 언제까지 돈을 벌기 위해 일해야 할까요?” 『더 플로』 이후 3년 만에 펴낸 『부의 곡선』의 핵심, ‘인생의 손익분기점(L-BEP)’을 저자가 직접 강의합니다. 앞으로 필요한 돈과 가진 자산, 들어올 현금흐름을 함께 놓고, 일해야만 하는 삶에서 언제, 얼마나 벗어날 수 있을지 계산해 보는 기준입니다.",
-                           "“How long must I keep working for money?” The author presents the core idea of The Curve of Wealth, her first book in three years after The Flow: a personal break-even point for life (L-BEP), which sets the money you will need against your assets and future cash flow.",
-                           "“我要为钱工作到什么时候？”作者亲自讲解继《The Flow》三年后的新书《财富曲线》的核心——“人生盈亏平衡点（L-BEP）”：把未来所需资金、现有资产与未来现金流放在一起，计算何时、在多大程度上可以摆脱必须工作的生活。") + "</p>"
-               + kv([(L("일시", "Date", "日期"), L("2026년 11월 22일(일) · 1부 오전 9:00~오후 1:00 / 2부 오후 2:00~6:00 (같은 내용, 택1)", "Sunday 22 November 2026 · Session 1: 9:00–13:00 / Session 2: 14:00–18:00 (same content; choose one)", "2026年11月22日（周日）· 第一场 9:00–13:00 / 第二场 14:00–18:00（内容相同，任选其一）")),
-                     (L("장소", "Venue", "地点"), L("서울 건국대학교 (2호선·7호선 건대입구역 인근)", "Konkuk University, Seoul (near Konkuk Univ. station, lines 2 and 7)", "首尔建国大学（地铁2号线、7号线建大入口站附近）")),
-                     (L("참가비", "Fee", "费用"), L("무료 · 사전 신청 필수 (선착순 마감)", "Free · registration required (first come, first served)", "免费 · 须提前报名（先到先得）")),
-                     (L("사인회", "Signing", "签售"), L("각 부 강연 뒤 진행 · 갖고 계신 책 지참 가능, 현장 구매 가능", "After each session · bring your copy or buy one on site", "每场讲座后进行 · 可携带已购图书，也可现场购买"))])
-               + '<h4 style="font-size:15px;margin:16px 0 2px;color:var(--gold-600)">' + L("함께 풀어볼 5가지 질문", "Five questions we will work through", "将共同探讨的5个问题") + "</h4>" + ticks(ev_q)
-               + '<p style="margin-top:16px">' + btn(L("강연·사인회 신청하기", "Register", "立即报名"), "https://sidaeinvest.com/go/2EWABtq9Jm4", ext=True) + "</p>"
-               + '<p class="note">' + L("신청은 주최 측 신청 페이지에서 받습니다. 강연은 교육을 위한 것이며 투자 권유가 아닙니다.", "Registration is handled on the organiser's page. The talk is educational and is not investment advice.", "报名通过主办方页面进行。讲座仅用于教育，不构成投资建议。") + "</p></article>")
-    reg(L("「부의 곡선」 무료 강연 & 저자 사인회", "The Curve of Wealth: free talk", "《财富曲线》免费讲座"), L("2026년 11월 22일(일), 서울 건국대", "22 November 2026, Konkuk University", "2026年11月22日，建国大学"), P("news", "event-2026-11-22"), "News")
+    # 「더 플로 2027 세계경제 전망」 세미나 공지 (2026-12-04 원장 지시로 게시. 포스터·안내장·후원 제안서는 원장이 준 자료, 시간은 포스터 기준 19:45)
+    ev_form, ev_guide, ev_sponsor = "https://docs.google.com/forms/d/e/1FAIpQLSdGC6IxKSpWdXeqaxat7f6v2upW--D0TTLGImxyss-4jN4xYA/viewform", "https://drive.google.com/file/d/1Lmzt43i0BmTRXWZkUXe4kYAyyK2T96h_/view", "https://drive.google.com/file/d/1mLlSx3CxD486_xMG5HoTRuDKdCd21iA2/view"
+    ev_prog = L(["1부 흐름 시계: 지금은 몇 시인가?", "2부 세계경제의 5대 흐름: 기술·산업·자본·지정학·디지털 자산", "3부 국가 ROE 랭킹: 누가 돈을 버는가", "4부 미·중 기술 패권 경쟁, 그리고 한국", "5부 2027 키워드 10 · 예측 10", "자정 카운트다운 세레모니"],
+                ["Part 1 — The Flow clock: what time is it now?", "Part 2 — Five flows of the world economy: technology, industry, capital, geopolitics, digital assets", "Part 3 — Country ROE ranking: who is making money?", "Part 4 — US–China technology rivalry, and Korea", "Part 5 — Ten keywords and ten forecasts for 2027", "Midnight countdown ceremony"],
+                ["第一部分 大势时钟：现在是几点？", "第二部分 世界经济的五大趋势：技术、产业、资本、地缘政治、数字资产", "第三部分 国家ROE排名：谁在赚钱", "第四部分 美中技术霸权竞争与韩国", "第五部分 2027年十大关键词与十项预测", "零点倒计时仪式"])
+    ev_poster = ('<a href="' + A("assets/flow2027-poster.pdf") + '" target="_blank" rel="noopener" style="flex:0 1 340px;min-width:240px"><img src="' + A("assets/flow2027-poster.jpg") + '" width="1100" height="1556" loading="lazy" '
+                 + 'style="width:100%;height:auto;border-radius:10px;display:block" alt="' + L("더 플로 2027 세계경제 전망 세미나 포스터", "Poster: The Flow 2027 World Economic Outlook seminar", "The Flow 2027 世界经济展望研讨会海报") + '"></a>')
+    ev_card = ('<article class="card" id="event-2026-12-31" style="margin-top:28px"><div class="num">' + L("공지 · 2026년 12월 31일(목)", "NOTICE · Thursday 31 December 2026", "公告 · 2026年12月31日（周四）") + "</div>"
+               + "<h3>" + L("안유화 교수와 함께하는 「더 플로 2027 세계경제 전망」 세미나", "The Flow 2027: World Economic Outlook — a New Year's Eve seminar with Professor An Yuhua", "与安玉花教授同行：The Flow（大势）2027 世界经济展望研讨会") + "</h3>"
+               + '<div style="display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start">' + ev_poster + '<div style="flex:1 1 320px;min-width:0">'
+               + "<p>" + L("시대인! 제야의 종소리, 세계경제의 5대 흐름을 읽다. 한 해의 마지막 밤에 2027년 돈과 기회가 어디로 흐르는지를 다섯 개의 장으로 짚고, 자정을 함께 맞습니다. 현장에 오시기 어려운 분은 유튜브 생중계로 함께하실 수 있습니다.",
+                           "On the last night of the year, Professor An reads where money and opportunity will flow in 2027, in five parts, and the audience sees in the new year together. Those who cannot attend in person can join by YouTube live stream. The seminar is in Korean.",
+                           "在一年的最后一夜，安玉花教授分五个部分解读2027年资金与机会的流向，并与听众一同迎接新年。无法到场者可通过YouTube直播参加。研讨会以韩语进行。") + "</p>"
+               + kv([(L("일시", "Date", "日期"), L("2026년 12월 31일(목) 19:45~24:00 · 입장 19:00부터", "Thursday 31 December 2026, 19:45–24:00 · doors open 19:00", "2026年12月31日（周四）19:45–24:00 · 19:00开始入场")),
+                     (L("장소", "Venue", "地点"), L("일지아트홀 (서울 강남구 선릉로 806 킹콩빌딩 B2 · 수인분당선 압구정로데오역 4번 출구 도보 5분) · 유튜브 생중계", "Ilji Art Hall, B2 Kingkong Building, 806 Seolleung-ro, Gangnam-gu, Seoul (5 minutes on foot from Apgujeong Rodeo station, exit 4) · YouTube live stream", "Ilji Art Hall（首尔江南区宣陵路806号 Kingkong大厦地下2层，水仁盆唐线狎鸥亭罗德奥站4号出口步行5分钟）· YouTube直播")),
+                     (L("참가비", "Fee", "费用"), L("현장·온라인 100,000원 · 12월 11일(금)까지 얼리버드 80,000원", "KRW 100,000 on site or online · early bird KRW 80,000 until Friday 11 December", "现场与线上均为100,000韩元 · 12月11日（周五）前早鸟价80,000韩元")),
+                     (L("신청", "How to register", "报名方式"), L("신청서 작성 뒤 참가비 입금 · 온라인 시청 방법은 입금 확인 뒤 안내", "Fill in the form, then pay the fee · viewing details for the live stream are sent once payment is confirmed", "填写报名表后缴纳费用 · 线上观看方式在确认到账后通知"))])
+               + '<h4 style="font-size:15px;margin:16px 0 2px;color:var(--gold-600)">' + L("다섯 개의 장, 그리고 자정", "Five parts, then midnight", "五个部分，直到零点") + "</h4>" + ticks(ev_prog)
+               + "</div></div>"
+               + '<div class="row-btns" style="margin-top:16px">' + btn(L("참석 신청하기", "Register", "立即报名"), ev_form, ext=True)
+               + btn(L("세미나 안내장 보기", "Seminar guide (PDF, Korean)", "研讨会介绍（PDF，韩文）"), ev_guide, "ghost", ext=True)
+               + btn(L("기업 후원 제안서 보기", "Sponsorship proposal (PDF, Korean)", "企业赞助方案（PDF，韩文）"), ev_sponsor, "ghost", ext=True) + "</div>"
+               + '<p class="note">' + L("신청은 구글 신청서로 받습니다. 세미나는 교육과 정보 제공을 위한 것이며 투자 권유가 아닙니다.", "Registration is by Google Form (in Korean). The seminar is for education and information and is not investment advice.", "通过谷歌表单报名（韩文）。研讨会仅用于教育与信息分享，不构成投资建议。") + "</p></article>")
+    reg(L("「더 플로 2027 세계경제 전망」 세미나", "The Flow 2027: World Economic Outlook seminar", "The Flow 2027 世界经济展望研讨会"), L("2026년 12월 31일(목) 19:45~24:00, 일지아트홀 · 유튜브 생중계", "31 December 2026, 19:45–24:00, Ilji Art Hall, Seoul · YouTube live", "2026年12月31日19:45–24:00，首尔 Ilji Art Hall · YouTube直播"), P("news", "event-2026-12-31"), "News")
     b += sec("news", "NEWS", L("연구원 소식", "News", "研究院动态"), "", notices() + ev_card)
     b += sec("media", "MEDIA", L("언론·미디어", "Media", "媒体"), L("방송과 영상, 팟캐스트로 중국과 세계 경제를 설명합니다.", "Explaining China and the world economy on air, on video and in podcast.", "通过电视节目、视频与播客解读中国与世界经济。"), media_cards() + channels()
              + f'<p class="note" style="margin-top:18px">{L("칼럼은 내일신문 「금요논단」에 연재하고 있습니다.", "Her current newspaper column runs in Naeil Shinmun on Fridays.", "目前在《明日新闻》周五专栏连载。")} <a href="{NAEIL_SEARCH}" target="_blank" rel="noopener">{L("최근 글 보기", "Latest pieces", "查看最新文章")}</a> · <a href="{P("research", "reports")}">{L("연구·칼럼 목록", "Research & commentary", "研究与评论")}</a></p>', "alt")

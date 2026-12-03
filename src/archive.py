@@ -34,9 +34,9 @@ DEEPDIVE = [
 
 # 다음 심층보고 안내(발행되면 DEEPDIVE 에 항목을 추가하고 이 문구를 다음 호로 바꾼다. 비우면 안내 상자를 숨긴다)
 DEEPDIVE_NEXT = {
-    "ko": "다음 심층보고는 2026년 12월 첫 주에 발행합니다. 주제는 ‘반도체 호황을 걷어낸 한국 수출의 진짜 모습’입니다. 미래 금융(디지털 위안화·토큰증권·탄소시장)도 심층보고 주제로 다룹니다.",
-    "en": "The next in-depth report will be published in the first week of December 2026, on what Korea's exports look like once the chip boom is stripped out. Future finance (the digital yuan, tokenised securities and carbon markets) is also among our in-depth topics.",
-    "zh": "下一期深度报告将于2026年12月第一周发布，主题是“剔除半导体热潮后韩国出口的真实面貌”。未来金融（数字人民币、代币化证券、碳市场）也是深度报告的主题。",
+    "ko": "다음 심층보고는 2026년 12월 둘째 주에 발행합니다. 주제는 ‘반도체 호황을 걷어낸 한국 수출의 진짜 모습’입니다. 미래 금융(디지털 위안화·토큰증권·탄소시장)도 심층보고 주제로 다룹니다.",
+    "en": "The next in-depth report will be published in the second week of December 2026, on what Korea's exports look like once the chip boom is stripped out. Future finance (the digital yuan, tokenised securities and carbon markets) is also among our in-depth topics.",
+    "zh": "下一期深度报告将于2026年12月第二周发布，主题是“剔除半导体热潮后韩国出口的真实面貌”。未来金融（数字人民币、代币化证券、碳市场）也是深度报告的主题。",
 }
 
 # ── CSAI 연구보고서 (연구·분석 > 연구보고서) ─────────────────────────
@@ -95,6 +95,15 @@ WRITINGS = [
 # status: "open"(점검 대기) · "hit"(맞음) · "miss"(빗나감) · "withdrawn"(거둠) · "partial"(일부 맞음)
 JUDGMENTS = [
     {
+        "id": "j-2026-12-01", "date": "2026-12-01",
+        "text": {"ko": "11월 대중 수출이 처음 300억 달러를 넘은 것은 중국 내수 회복이 아니라 반도체 때문이며, 반도체를 뺀 대중 수출은 반도체를 뺀 전체 수출보다 느리게 늘었다.", "en": "Korea's exports to China passed $30bn for the first time in November because of chips, not because Chinese domestic demand recovered, and exports to China excluding chips grew more slowly than total exports excluding chips.", "zh": "11月韩国对华出口首次突破300亿美元，靠的是半导体，而不是中国内需回暖；剔除半导体的对华出口增速低于剔除半导体的整体出口。"},
+        "evidence": {"ko": "11월 대중 수출 306.2억 달러(+154.3%) 가운데 1~25일 대중 반도체 수출만 183억 달러(+352%)로, 적어도 약 60%가 반도체다(CSAI 계산). 반도체를 뺀 전체 수출은 약 35% 늘었고, 반도체를 뺀 대중 수출은 어림 약 24%다(CSAI 계산, 확정 전).", "en": "Of November's $30.62bn in exports to China (+154.3%), chip exports in 1–25 November alone were $18.3bn (+352%), so at least about 60% is chips (CSAI arithmetic). Total exports excluding chips rose about 35%; exports to China excluding chips rose roughly 24% (CSAI arithmetic, not yet confirmed).", "zh": "11月对华出口306.2亿美元（+154.3%）中，仅1日至25日的对华半导体出口就达183亿美元（+352%），至少约60%是半导体（CSAI测算）。剔除半导体的整体出口增长约35%，剔除半导体的对华出口估算约24%（CSAI测算，尚未确认）。"},
+        "invalid": {"ko": "12월 15일 무렵 나오는 관세청 11월 확정 통계에서 반도체를 뺀 대중 수출 증가율이 반도체를 뺀 전체 수출 증가율보다 높으면 이 판단을 거둔다.", "en": "We withdraw this judgment if the final customs data for November, due around 15 December, show exports to China excluding chips growing faster than total exports excluding chips.", "zh": "若12月15日前后公布的关税厅11月确定统计显示，剔除半导体的对华出口增速高于剔除半导体的整体出口，则撤回这一判断。"},
+        "review": {"ko": "2026년 12월 15일 무렵 관세청 11월 확정 통계 발표 뒤", "en": "After the final customs data for November, due around 15 December 2026", "zh": "2026年12月15日前后关税厅11月确定统计发布之后"},
+        "link": ["focus", "note-2026-11-30"],
+        "status": "open",
+    },
+    {
         "id": "j-2026-11-15", "date": "2026-11-15",
         "text": {"ko": "11월 초 대중 수출 급증은 중국 내수 회복이 아니라 반도체 가격 효과가 이끈 것이다.", "en": "The surge in Korea's exports to China in early November was driven by chip prices, not by a recovery in Chinese domestic demand.", "zh": "11月初韩国对华出口激增，是半导体价格效应带动的，而不是中国内需回暖。"},
         "evidence": {"ko": "11월 1~10일 반도체 수출 증가율(331.2%)이 대중 수출 증가율(148%)을 크게 웃돈다.", "en": "In 1–10 November, chip export growth (331.2%) far exceeded growth in exports to China (148%).", "zh": "11月1至10日，半导体出口增速（331.2%）远高于对华出口增速（148%）。"},
@@ -102,13 +111,20 @@ JUDGMENTS = [
         "review": {"ko": "2026년 12월 1일 통계 발표 뒤", "en": "After the data release on 1 December 2026", "zh": "2026年12月1日统计发布之后"},
         "link": ["focus", "flash-2026-11"],
         "status": "open",
-        # "result": {"ko": "점검 결과 한두 문장", …}, "reviewed": "2026-12-02",
+        # 2026-12-04 원장 결정: 관세청 11월 확정 통계(12월 15일 무렵)를 본 뒤 확정한다. 그때 status 와 result 를 확정 문구로 바꾼다.
+        "result": {
+            "ko": "잠정: 판단을 유지합니다. 12월 1일 월간 통계는 나라별 품목 숫자가 1~25일 기준이라 무효화 조건을 직접 재지 못했습니다. 어림으로는 반도체를 뺀 대중 수출(약 24%, CSAI 계산)이 반도체를 뺀 전체 수출(약 35%)보다 느리게 늘었습니다. 12월 15일 무렵 나오는 관세청 11월 확정 통계로 확인한 뒤 확정합니다.",
+            "en": "Provisional: the judgment stands. In the monthly release of 1 December, product figures by country cover only 1–25 November, so the invalidation condition could not be measured directly. On our approximation, exports to China excluding chips (about 24%, CSAI arithmetic) grew more slowly than total exports excluding chips (about 35%). We will confirm the result against the final customs data for November, due around 15 December.",
+            "zh": "暂定：维持这一判断。12月1日的月度统计中，分国别的品类数据只到11月25日，无法直接检验失效条件。按估算，剔除半导体的对华出口（约24%，CSAI测算）增速低于剔除半导体的整体出口（约35%）。将以12月15日前后公布的关税厅11月确定统计核实后再作最终评定。",
+        },
+        "reviewed": "2026-12-04",
     },
 ]
 
 # ── 연구원 소식 (뉴스·자료) ───────────────────────────────────────────
 NOTICES = [
-    {"date": "2026-11-18", "title": {"ko": "「부의 곡선」 출간 기념 무료 강연 & 저자 사인회 (11월 22일, 건국대)", "en": "Free talk and book signing for The Curve of Wealth (22 Nov, Konkuk University)", "zh": "《财富曲线》出版纪念免费讲座与签售会（11月22日，建国大学）"}, "link": ["news", "event-2026-11-22"]},
+    {"date": "2026-11-18", "title": {"ko": "「부의 곡선」 출간 기념 무료 강연 & 저자 사인회 (11월 22일, 건국대)", "en": "Free talk and book signing for The Curve of Wealth (22 Nov, Konkuk University)", "zh": "《财富曲线》出版纪念免费讲座与签售会（11月22日，建国大学）"}},
+    {"date": "2026-12-04", "title": {"ko": "「더 플로 2027 세계경제 전망」 세미나 참석 신청 안내 (12월 31일, 일지아트홀 · 유튜브 생중계)", "en": "Registration open: The Flow 2027 World Economic Outlook seminar (31 Dec, Ilji Art Hall and YouTube live)", "zh": "The Flow 2027 世界经济展望研讨会开始报名（12月31日，Ilji Art Hall · YouTube直播）"}, "link": ["news", "event-2026-12-31"]},
     {"date": "2026-12-24", "title": {"ko": "연례 중국 전망 포럼 개최 예정", "en": "Annual China outlook forum to be held", "zh": "年度中国展望论坛即将举行"}, "link": ["global", "events"]},
     {"date": "2026-11-15", "title": {"ko": "홈페이지 개편, 원장 인사말과 조직도 공개", "en": "Website relaunched; President's greeting and organisation chart published", "zh": "网站改版，发布院长致辞与组织架构图"}, "link": ["about", "greeting"]},
     {"date": "2026-11-15", "title": {"ko": "「열흘 노트」 첫 호 발행 (한국 수출로 읽는 중국)", "en": "First Ten-Day Note published: China through Korean Exports", "zh": "《旬报》首期发布（从韩国出口看中国）"}, "link": ["focus", "flash-2026-11"]},
@@ -119,7 +135,8 @@ NOTICES = [
 # 날짜가 지난 행사는 지우지 않아도 빌드할 때 자동으로 '지난 행사'로 옮겨진다.
 # 끝난 뒤 후기·자료가 있으면 "result": {…}, "link": … 를 채운다. home=True 는 첫 화면에도 보일 행사.
 EVENTS = [
-    {"date": "2026-11-22", "home": True, "title": {"ko": "「부의 곡선」 출간 기념 무료 강연 & 저자 사인회 (서울 건국대)", "en": "Free talk and book signing: The Curve of Wealth (Konkuk University, Seoul)", "zh": "《财富曲线》出版纪念免费讲座与签售会（首尔建国大学）"}, "link": ["news", "event-2026-11-22"]},
+    {"date": "2026-11-22", "home": True, "title": {"ko": "「부의 곡선」 출간 기념 무료 강연 & 저자 사인회 (서울 건국대)", "en": "Free talk and book signing: The Curve of Wealth (Konkuk University, Seoul)", "zh": "《财富曲线》出版纪念免费讲座与签售会（首尔建国大学）"}},
+    {"date": "2026-12-31", "home": True, "title": {"ko": "「더 플로 2027 세계경제 전망」 세미나 (서울 일지아트홀 · 유튜브 생중계, 19:45)", "en": "The Flow 2027: World Economic Outlook seminar (Ilji Art Hall, Seoul, and YouTube live, 19:45)", "zh": "The Flow 2027 世界经济展望研讨会（首尔 Ilji Art Hall · YouTube直播，19:45）"}, "link": ["news", "event-2026-12-31"]},
     {"date": "2026-12-15", "title": {"ko": "영문 분기 노트 「Korea Sensor」 첫 호", "en": "First issue of the English quarterly note Korea Sensor", "zh": "英文季度简报 Korea Sensor 首期"}},
     {"date": "2026-12-24", "home": True, "title": {"ko": "연례 중국 전망 포럼: 2027년 중국 경제 전망, 정책 문장으로 읽는 방향", "en": "Annual China outlook forum: the 2027 outlook for China's economy, read through policy language", "zh": "年度中国展望论坛：2027年中国经济展望——从政策措辞读方向"}},
     {"date": "2027-01-15", "home": True, "title": {"ko": "CEO China Roundtable 첫 회 (분기 1회, 초청형)", "en": "CEO China Roundtable: first session (quarterly, by invitation)", "zh": "CEO China Roundtable 首期（每季度一次，邀请制）"}},
