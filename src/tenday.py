@@ -36,12 +36,220 @@
 """
 
 NEXT_ISSUE = {
-    "ko": "2026년 12월 1~10일 통계가 발표되는 날(12월 11일 무렵)",
-    "en": "The day the figures for 1–10 December 2026 are released (around 11 December)",
-    "zh": "2026年12月1至10日统计发布之日（12月11日前后）"
+    "ko": "2026년 12월 1~20일 통계가 발표되는 날(12월 21일 무렵)",
+    "en": "The day the figures for 1–20 December 2026 are released (around 21 December)",
+    "zh": "2026年12月1至20日统计发布之日（12月21日前后）"
 }
 
 TENDAY = [
+    {
+        "id": "2026-12-10",
+        "asof": "2026-12-11",
+        "period": {
+            "ko": "2026년 12월 1~10일 통계",
+            "en": "1–10 December 2026",
+            "zh": "2026年12月1至10日"
+        },
+        "title": {
+            "ko": "대중 수출은 12월 초에도 135.7% 늘었다. 늘어난 수출의 4분의 3은 반도체다",
+            "en": "Exports to China rose 135.7% in early December. Three-quarters of the export gain is chips",
+            "zh": "12月上旬对华出口仍增长135.7%，出口增量的四分之三来自半导体"
+        },
+        "basis": {
+            "ko": "기준일 2026년 12월 11일 · 관세청 12월 1~10일 수출입 현황(12월 11일 발표)",
+            "en": "As of 11 December 2026 · Korea Customs Service release for 1–10 December (published 11 December)",
+            "zh": "基准日：2026年12月11日 · 韩国关税厅12月1至10日进出口现况（12月11日发布）"
+        },
+        "points": {
+            "ko": [
+                "12월 1~10일 대중 수출은 99.6억 달러로 1년 전보다 135.7% 늘었습니다. 11월 1~10일(148%)보다 낮지만 대미(81.0%)와 전체(83.4%)를 크게 웃돕니다. 전체 수출에서 중국의 몫은 1년 전 약 21%에서 약 26%로 커졌습니다(CSAI 계산).",
+                "전체 수출은 376.7억 달러로 1~10일 기준 역대 최대입니다. 늘어난 약 171억 달러 가운데 약 129억 달러(약 75%)가 반도체입니다(CSAI 계산). 반도체 비중은 48.1%로 11월 1~10일(49.7%)보다 조금 낮습니다.",
+                "반도체를 뺀 수출은 약 28% 늘었습니다(CSAI 계산). 그중 얼마가 중국으로 갔는지는 열흘 통계로 알 수 없습니다. 중국의 11월 수입은 41.8% 늘었지만 소비자물가는 0.6% 오르는 데 그쳤습니다. 대중 수출 급증을 중국 내수 회복으로 읽기는 여전히 이릅니다."
+            ],
+            "en": [
+                "Korea's exports to China in 1–10 December were $9.96bn, up 135.7% from a year earlier. That is below the 148% of 1–10 November but far above growth to the US (81.0%) and in total exports (83.4%). China's share of total exports rose from about 21% a year ago to about 26% (CSAI arithmetic).",
+                "Total exports were $37.67bn, a record for the first ten days of a month. Of the gain of about $17.1bn, about $12.9bn (about 75%) was chips (CSAI arithmetic). Chips made up 48.1% of exports, a little below the 49.7% of 1–10 November.",
+                "Exports excluding chips rose about 28% (CSAI arithmetic). The ten-day release does not show how much of that went to China. China's imports rose 41.8% in November, but its consumer prices rose only 0.6%. It is still too early to read the jump in exports to China as a recovery in Chinese domestic demand."
+            ],
+            "zh": [
+                "12月1日至10日，韩国对华出口为99.6亿美元，同比增长135.7%。虽低于11月1日至10日的148%，但远高于对美出口（81.0%）和出口总额（83.4%）的增速。中国在出口总额中的占比由一年前的约21%升至约26%（CSAI测算）。",
+                "出口总额为376.7亿美元，创月度前10日历史新高。在约171亿美元的增量中，约129亿美元（约75%）来自半导体（CSAI测算）。半导体占比为48.1%，略低于11月1日至10日的49.7%。",
+                "剔除半导体的出口增长约28%（CSAI测算）。其中有多少流向中国，十日统计无从得知。中国11月进口增长41.8%，但居民消费价格仅上涨0.6%。把对华出口激增解读为中国内需回暖，仍为时尚早。"
+            ]
+        },
+        "numbers": {
+            "ko": [
+                "전체 수출 376.7억 달러(+83.4%). 1~10일 기준 역대 최대. 조업일수 8.5일(작년과 같음), 일평균 44.3억 달러(+83.4%)",
+                "반도체 181.2억 달러(+243.8%). 비중 48.1%, 1년 전보다 22.4%포인트 상승. 컴퓨터 주변기기 16.9억 달러(+251.7%), 승용차 16.3억 달러(+19.6%), 철강제품 14.2억 달러(+18.8%)",
+                "대중 수출 99.6억 달러(+135.7%), 대미 수출 64.7억 달러(+81.0%). 대만 +200.3%, 유럽연합 +95.5%, 베트남 +55.3%",
+                "수입 265.4억 달러(+28.7%), 무역수지 111.3억 달러 흑자. 반도체 수입 +71.3%, 에너지 수입 +79.0%. 올해 누계 수출 1조 895억 달러(+65.0%)",
+                "CSAI 계산: 반도체를 뺀 수출 약 195억 달러, 약 28% 증가(일평균으로도 같음). 컴퓨터 주변기기까지 빼면 약 21%. 대중 비중 약 26%, 대미 약 17%(반올림된 공표치로 계산한 어림값)"
+            ],
+            "en": [
+                "Total exports $37.67bn (+83.4%), a record for the first ten days of a month. 8.5 working days (the same as last year); daily average $4.43bn (+83.4%)",
+                "Chips $18.12bn (+243.8%), 48.1% of exports, up 22.4 points from a year earlier. Computer peripherals $1.69bn (+251.7%), cars $1.63bn (+19.6%), steel products $1.42bn (+18.8%)",
+                "To China $9.96bn (+135.7%); to the US $6.47bn (+81.0%). Taiwan +200.3%, the EU +95.5%, Vietnam +55.3%",
+                "Imports $26.54bn (+28.7%), trade surplus $11.13bn. Chip imports +71.3%, energy imports +79.0%. Exports for the year to date $1,089.5bn (+65.0%)",
+                "CSAI arithmetic: exports excluding chips about $19.5bn, up about 28% (the same on a daily-average basis); excluding computer peripherals as well, about 21%. China about 26% of exports, the US about 17% (approximations from rounded published figures)"
+            ],
+            "zh": [
+                "出口总额376.7亿美元（+83.4%），创月度前10日历史新高；工作日8.5天（与去年相同），日均44.3亿美元（+83.4%）",
+                "半导体181.2亿美元（+243.8%），占比48.1%，同比上升22.4个百分点；计算机周边设备16.9亿美元（+251.7%），乘用车16.3亿美元（+19.6%），钢铁制品14.2亿美元（+18.8%）",
+                "对华出口99.6亿美元（+135.7%），对美出口64.7亿美元（+81.0%）；对台湾地区+200.3%，对欧盟+95.5%，对越南+55.3%",
+                "进口265.4亿美元（+28.7%），贸易顺差111.3亿美元；半导体进口+71.3%，能源进口+79.0%；今年累计出口10,895亿美元（+65.0%）",
+                "CSAI测算：剔除半导体的出口约195亿美元，同比增长约28%（按日均计算亦同）；再剔除计算机周边设备则约21%；对华占比约26%，对美约17%（依据四舍五入后的公布数据估算）"
+            ]
+        },
+        "reading": {
+            "ko": [
+                "대중 증가율(135.7%)이 대미(81.0%)를 크게 앞섰습니다. 11월 1~10일에는 대미(163.6%)가 더 높았습니다. 기저효과는 아닙니다. 작년 같은 기간 대중 수출은 12.9% 늘었고 대미 수출은 3.2% 줄었습니다. 다만 열흘 통계에는 나라별 품목 내역이 없어 이 차이가 반도체 때문인지 가릴 수 없고, ‘반도체를 뺀 대중 수출’과 ‘반도체를 뺀 전체 수출’도 견주지 못했습니다. 11월 1~25일에는 각각 19.1%, 31.9% 늘었습니다(CSAI 계산).",
+                "조업일수가 작년과 같아 조업일수 효과는 없습니다. 일평균 증가율은 11월의 95~96%에서 83.4%로 낮아졌습니다. 일평균 수출액 44.3억 달러는 11월 1~10일(약 44.7억 달러)과 비슷한데, 비교 대상인 작년 일평균이 약 22.6억 달러에서 24.2억 달러로 높아졌기 때문입니다(11월 값은 달력으로 센 조업일수로 한 CSAI 계산). 금액은 한 달 전 수준에서 더 늘지 않았습니다. 가격과 물량은 12월 15일 한국은행 11월 수출물가·무역지수에서 갈라 보겠습니다.",
+                "반대 방향을 가리키는 숫자도 있습니다. 중국의 11월 수입은 달러 기준 41.8% 늘어 5년여 만에 가장 빠릅니다. 다만 소비자물가는 0.6% 오르는 데 그쳤고 소비재 출고가격은 0.4% 내렸습니다. 값이 크게 오른 것은 데이터 저장장치(+40.3%), 컴퓨터(+22.9%), 휴대전화(+18.3%)입니다. 신화통신은 이를 탄탄한 수요로 풀이했고, AP통신이 전한 민간 분석기관은 수입 급증이 내수 회복보다 수입 가격 상승을 반영한다고 봤습니다. 해석이 갈립니다."
+            ],
+            "en": [
+                "Growth to China (135.7%) was far above growth to the US (81.0%). In 1–10 November the US figure (163.6%) was the higher one. This is not a base effect. In the same period last year, exports to China rose 12.9% and exports to the US fell 3.2%. But the ten-day release has no product breakdown by country, so we cannot tell whether the gap comes from chips, and we could not compare exports to China excluding chips with total exports excluding chips. In 1–25 November they rose 19.1% and 31.9% (CSAI arithmetic).",
+                "Working days were the same as last year, so there is no working-day effect. Daily-average growth fell from 95–96% in November to 83.4%. The daily average of $4.43bn is close to that of 1–10 November (about $4.47bn); growth fell because last year's daily average, the base, rose from about $2.26bn to $2.42bn (the November values are CSAI arithmetic, using working days counted from the calendar). The value has not grown from a month ago. We will separate price and volume with the Bank of Korea's November export price and trade indexes on 15 December.",
+                "Some figures point the other way. China's imports rose 41.8% in dollar terms in November, the fastest in more than five years. But consumer prices rose only 0.6%, and factory-gate prices of consumer goods fell 0.4%. The large price rises were in data storage devices (+40.3%), computers (+22.9%) and mobile phones (+18.3%). Xinhua read this as solid demand. A private research firm quoted by AP said the import jump reflects higher import prices more than a recovery in domestic demand. The readings differ."
+            ],
+            "zh": [
+                "对华出口增速（135.7%）大幅高于对美（81.0%）。而在11月1日至10日，对美（163.6%）更高。这不是基数效应：去年同期对华出口增长12.9%，对美出口下降3.2%。不过，十日统计没有分国别的品类明细，无法判断这一差距是否来自半导体，也无法比较“剔除半导体的对华出口”与“剔除半导体的整体出口”。11月1日至25日，两者分别增长19.1%和31.9%（CSAI测算）。",
+                "工作日与去年相同，不存在工作日效应。日均增速由11月的95%至96%降至83.4%。日均出口额44.3亿美元，与11月1日至10日（约44.7亿美元）相近；增速下降，是因为作为比较基数的去年日均出口额由约22.6亿美元升至24.2亿美元（11月的数值为CSAI测算，工作日按日历计）。出口金额与一个月前相比没有继续增加。价格与数量将在12月15日韩国银行11月出口物价与贸易指数中拆分。",
+                "也有方向相反的数字。中国11月进口按美元计增长41.8%，为五年多来最快。但居民消费价格仅上涨0.6%，生活资料出厂价格下降0.4%。涨幅大的是数据存储设备（+40.3%）、计算机（+22.9%）和手机（+18.3%）。新华社将其解读为需求稳固；美联社援引的一家民间研究机构则认为，进口激增更多反映进口价格上涨，而不是内需回暖。两种解读并不一致。"
+            ]
+        },
+        "korea": {
+            "ko": [
+                "대중 수출 총액은 여전히 반도체의 숫자입니다. 반도체와 컴퓨터 주변기기를 빼면 전체 수출 증가율은 약 21%이고, 가전제품(-8.1%)과 정밀기기(-5.9%)는 줄었습니다. 중국은 12월 9~10일 중앙경제공작회의에서 내수 확대를 내년 첫 과제로 꼽았지만 구체적인 규모는 아직 내놓지 않았습니다. 반도체 밖 기업은 내년 대중 매출 계획과 재고·채용을 수출 총액이나 정책 기대가 아니라 자기 품목의 주문 물량에 맞춰야 합니다.",
+                "오른 값은 파는 쪽에는 매출이고 사는 쪽에는 원가입니다. 한국의 반도체 수입은 71.3%, 에너지 수입은 79.0% 늘었습니다. 중국에서도 컴퓨터와 휴대전화 값이 두 자릿수로 올랐습니다. 완제품 값이 오르면 판매 물량과 다른 부품의 발주가 흔들릴 수 있습니다. 반도체를 사서 쓰는 기업과 중국 완제품 업체에 부품·소재를 파는 기업은 조달 계약의 가격 조건과, 오른 원가를 판매가에 옮길 여지를 점검할 때입니다."
+            ],
+            "en": [
+                "Total exports to China are still a chip number. Excluding chips and computer peripherals, total exports grew about 21%, and exports of home appliances (-8.1%) and precision instruments (-5.9%) fell. At the Central Economic Work Conference on 9–10 December, China put expanding domestic demand first among next year's tasks, but it has not yet given the size of any measures. Companies outside chips should set next year's China sales plan, inventory and hiring by order volumes for their own products, not by total exports or by policy expectations.",
+                "A higher price is revenue for the seller and a cost for the buyer. Korea's chip imports rose 71.3% and its energy imports 79.0%. In China, too, prices of computers and mobile phones rose by double digits. When finished-product prices rise, sales volumes and orders for other parts can be shaken. Companies that buy chips, and companies that sell parts and materials to Chinese device makers, should check the price terms in their supply contracts and how much of the higher cost they can pass on to selling prices."
+            ],
+            "zh": [
+                "对华出口总额仍然是半导体的数字。剔除半导体和计算机周边设备后，整体出口增速约为21%，家电（-8.1%）和精密仪器（-5.9%）出口下降。中国在12月9日至10日的中央经济工作会议上把扩大内需列为明年任务之首，但具体规模尚未公布。半导体以外的企业，明年的对华销售计划、库存和招聘，应当依据本企业产品的订单数量，而不是出口总额或政策预期。",
+                "价格上涨对卖方是收入，对买方是成本。韩国半导体进口增长71.3%，能源进口增长79.0%。在中国，计算机和手机价格也出现两位数上涨。整机价格上涨时，销量和其他零部件的订单都可能受到影响。采购半导体的企业，以及向中国整机厂商供应零部件和材料的企业，现在应当检查采购合同的价格条款，以及上涨的成本能在多大程度上转嫁到售价。"
+            ]
+        },
+        # 이번 호에는 "judgment" 를 넣지 않았다: 초안의 [판단 제안]에 대한 원장 확인이 없어 빼고 올렸다(2026-12-15).
+        # "example" 의 verdict 는 판단이 아니라 이번 호 요지를 한 구절로 쓴 것이다.
+        "example": {
+            "stats": [
+                [
+                    "+135.7%",
+                    {
+                        "ko": "12월 초 대중 수출 증가",
+                        "en": "exports to China in early December",
+                        "zh": "12月上旬对华出口增长"
+                    }
+                ],
+                [
+                    "48.1%",
+                    {
+                        "ko": "전체 수출 중 반도체 비중",
+                        "en": "chips' share of all exports",
+                        "zh": "半导体占出口比重"
+                    }
+                ]
+            ],
+            "verdict": {
+                "ko": "늘어난 수출의 약 4분의 3이 반도체",
+                "en": "about three-quarters of the export gain is chips",
+                "zh": "出口增量约四分之三来自半导体"
+            }
+        },
+        "exec_q": {
+            "ko": [
+                "수출 통계에서는 중국행이 미국행보다 훨씬 빠르게 늘었다. 우리 회사의 중국·미국 매출도 같은 방향인가? 다르다면 무엇 때문인가?",
+                "중국 고객이 오른 부품 값을 이유로 우리 품목의 단가 인하나 발주 조정을 요구하고 있는가?"
+            ],
+            "en": [
+                "In the trade data, exports to China grew far faster than exports to the US. Are your own sales to China and to the US moving the same way? If not, why?",
+                "Are your Chinese customers asking for lower prices or changing their orders for your products because their other parts now cost more?"
+            ],
+            "zh": [
+                "在贸易统计中，对华出口的增速远高于对美出口。贵公司对中国和对美国的销售是否也是同一方向？如果不是，原因是什么？",
+                "中国客户是否以其他零部件涨价为由，要求贵公司产品降价或调整订单？"
+            ]
+        },
+        "next": {
+            "ko": [
+                "12월 15일 무렵 관세청 11월 확정 통계에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출보다 빠르게 늘었는지(지난 호 판단의 무효화 조건). 같은 날 한국은행 11월 수출물가·무역지수에서 D램 가격과 수출물량이 함께 오르는지",
+                "12월 21일 무렵 관세청 12월 1~20일 통계에서 대중·대미 증가율의 차이가 이어지는지. 조업일수가 작년보다 하루 적으므로(달력 기준 15.5일, 작년 16.5일) 일평균으로 봅니다.",
+                "2027년 1월 1일 무렵 산업통상부 12월 수출입 동향에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출보다 느리게 늘었는지"
+            ],
+            "en": [
+                "Around 15 December: whether exports to China excluding chips grew faster than total exports excluding chips in the final customs data for November (the invalidation condition of our previous judgment). On the same day, whether DRAM prices and export volumes rise together in the Bank of Korea's November export price and trade indexes",
+                "Around 21 December: whether the gap between growth to China and growth to the US holds in the customs release for 1–20 December. There is one working day fewer than last year (15.5 against 16.5 by the calendar), so we will read the daily average.",
+                "Around 1 January 2027: whether exports to China excluding chips grew more slowly than total exports excluding chips in the trade ministry's December figures"
+            ],
+            "zh": [
+                "12月15日前后：关税厅11月确定统计中，剔除半导体的对华出口增速是否快于剔除半导体的整体出口（上一期判断的失效条件）；以及同日韩国银行11月出口物价与贸易指数中，DRAM价格与出口数量是否同步上升",
+                "12月21日前后：关税厅12月1至20日统计中，对华与对美出口增速的差距能否延续。工作日比去年少一天（按日历为15.5天，去年16.5天），因此看日均数。",
+                "2027年1月1日前后：产业通商部12月进出口动向中，剔除半导体的对华出口增速是否低于剔除半导体的整体出口"
+            ]
+        },
+        "sources": [
+            [
+                "이투데이",
+                "https://www.etoday.co.kr/news/view/2659765"
+            ],
+            [
+                "조세금융신문",
+                "https://www.tfmedia.co.kr/news/article.html?no=209663"
+            ],
+            [
+                "The Korea Times",
+                "https://www.koreatimes.co.kr/economy/others/20261211/exports-up-83-in-first-10-days-of-dec"
+            ],
+            [
+                "아시아경제",
+                "https://view.asiae.co.kr/article/2026121109473609594"
+            ],
+            [
+                "관세청 2025년 12월 1~10일 수출입 현황",
+                "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=2891&bbsId=1362&nttSn=10153154&nttSnUrl=f92b5ce36f116cd4e5f1e3b303821ab0"
+            ],
+            [
+                "KDI 경제교육·정보센터",
+                "https://eiec.kdi.re.kr/policy/materialView.do?num=274665"
+            ],
+            [
+                "신화통신(중국 11월 물가)",
+                "https://english.news.cn/20261209/8589264aebf84200af837b5d8dd1fc4f/c.html"
+            ],
+            [
+                "AP(중국 11월 무역)",
+                "https://www.ajc.com/news/2026/12/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/"
+            ],
+            [
+                "Global Times(중국 11월 무역)",
+                "https://www.globaltimes.cn/page/202612/1375837.shtml"
+            ],
+            [
+                "신화통신(중앙경제공작회의)",
+                "https://english.news.cn/20261210/222d4ac877ca4e90a9715a1b0fd13659/c.html"
+            ],
+            [
+                "뉴스핌(중앙경제공작회의)",
+                "https://www.newspim.com/news/view/20261210001491"
+            ],
+            [
+                "한국은행 통계 공표 일정",
+                "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?menuNo=200775"
+            ]
+        ],
+        "source_pre": {
+            "ko": "관세청 발표(2026.12.11)를 전한 보도, 지난해 같은 기간 관세청 자료, 중국 국가통계국·해관총서 발표(2026.12.8~9)와 중앙경제공작회의(12.9~10)를 전한 보도, 한국은행 공표 일정: ",
+            "en": "Reports of the Korea Customs Service release (11 Dec 2026), last year's customs release for the same period, reports of the releases by China's statistics bureau and customs (8–9 Dec 2026) and of the Central Economic Work Conference (9–10 Dec), and the Bank of Korea's release calendar: ",
+            "zh": "转引韩国关税厅数据（2026.12.11）的报道、关税厅去年同期资料、转引中国国家统计局和海关总署数据（2026.12.8—9）及中央经济工作会议（12.9—10）的报道、韩国银行统计发布日程："
+        },
+        "source_post": {
+            "ko": ". 비중, 반도체 제외 수치, 증가분에서 반도체가 차지하는 몫, 11월 1~10일 일평균은 CSAI 계산입니다.",
+            "en": ". Shares, ex-chip figures, the chip share of the gain and the daily averages for 1–10 November are CSAI arithmetic.",
+            "zh": "。占比、剔除半导体的数值、半导体在增量中的比重及11月1日至10日的日均数为CSAI测算。"
+        }
+    },
     {
         "id": "2026-11-30",
         "asof": "2026-12-01",
