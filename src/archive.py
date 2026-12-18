@@ -34,9 +34,9 @@ DEEPDIVE = [
 
 # 다음 심층보고 안내(발행되면 DEEPDIVE 에 항목을 추가하고 이 문구를 다음 호로 바꾼다. 비우면 안내 상자를 숨긴다)
 DEEPDIVE_NEXT = {
-    "ko": "다음 심층보고는 2026년 12월 둘째 주에 발행합니다. 주제는 ‘반도체 호황을 걷어낸 한국 수출의 진짜 모습’입니다. 미래 금융(디지털 위안화·토큰증권·탄소시장)도 심층보고 주제로 다룹니다.",
-    "en": "The next in-depth report will be published in the second week of December 2026, on what Korea's exports look like once the chip boom is stripped out. Future finance (the digital yuan, tokenised securities and carbon markets) is also among our in-depth topics.",
-    "zh": "下一期深度报告将于2026年12月第二周发布，主题是“剔除半导体热潮后韩国出口的真实面貌”。未来金融（数字人民币、代币化证券、碳市场）也是深度报告的主题。",
+    "ko": "다음 심층보고는 2026년 12월 넷째 주에 발행합니다. 주제는 ‘반도체 호황을 걷어낸 한국 수출의 진짜 모습’입니다. 미래 금융(디지털 위안화·토큰증권·탄소시장)도 심층보고 주제로 다룹니다.",
+    "en": "The next in-depth report will be published in the fourth week of December 2026, on what Korea's exports look like once the chip boom is stripped out. Future finance (the digital yuan, tokenised securities and carbon markets) is also among our in-depth topics.",
+    "zh": "下一期深度报告将于2026年12月第四周发布，主题是“剔除半导体热潮后韩国出口的真实面貌”。未来金融（数字人民币、代币化证券、碳市场）也是深度报告的主题。",
 }
 
 # ── CSAI 연구보고서 (연구·분석 > 연구보고서) ─────────────────────────
@@ -125,7 +125,7 @@ JUDGMENTS = [
 NOTICES = [
     {"date": "2026-11-18", "title": {"ko": "「부의 곡선」 출간 기념 무료 강연 & 저자 사인회 (11월 22일, 건국대)", "en": "Free talk and book signing for The Curve of Wealth (22 Nov, Konkuk University)", "zh": "《财富曲线》出版纪念免费讲座与签售会（11月22日，建国大学）"}},
     {"date": "2026-12-04", "title": {"ko": "「더 플로 2027 세계경제 전망」 세미나 참석 신청 안내 (12월 31일, 일지아트홀 · 유튜브 생중계)", "en": "Registration open: The Flow 2027 World Economic Outlook seminar (31 Dec, Ilji Art Hall and YouTube live)", "zh": "The Flow 2027 世界经济展望研讨会开始报名（12月31日，Ilji Art Hall · YouTube直播）"}, "link": ["news", "event-2026-12-31"]},
-    {"date": "2026-12-24", "title": {"ko": "연례 중국 전망 포럼 개최 예정", "en": "Annual China outlook forum to be held", "zh": "年度中国展望论坛即将举行"}, "link": ["global", "events"]},
+    {"date": "2026-12-18", "title": {"ko": "연례 중국 전망 포럼은 2027년부터 엽니다. 올해 전망은 12월 31일 「더 플로 2027」 세미나에서 다룹니다", "en": "The annual China outlook forum will be held from 2027; this year's outlook is covered at The Flow 2027 seminar on 31 December", "zh": "年度中国展望论坛自2027年起举办；今年的展望并入12月31日的 The Flow 2027 研讨会"}, "link": ["news", "event-2026-12-31"]},
     {"date": "2026-11-15", "title": {"ko": "홈페이지 개편, 원장 인사말과 조직도 공개", "en": "Website relaunched; President's greeting and organisation chart published", "zh": "网站改版，发布院长致辞与组织架构图"}, "link": ["about", "greeting"]},
     {"date": "2026-11-15", "title": {"ko": "「열흘 노트」 첫 호 발행 (한국 수출로 읽는 중국)", "en": "First Ten-Day Note published: China through Korean Exports", "zh": "《旬报》首期发布（从韩国出口看中国）"}, "link": ["focus", "flash-2026-11"]},
     {"date": "2026-11", "title": {"ko": "연구보고서 「반도체 공급망 대전환 2026」 발간", "en": "Research report published: The Great Semiconductor Supply-chain Shift 2026", "zh": "研究报告《半导体供应链大转变 2026》发布"}, "link": ["research", "report-supply-chain-01"]},
@@ -137,8 +137,8 @@ NOTICES = [
 EVENTS = [
     {"date": "2026-11-22", "home": True, "title": {"ko": "「부의 곡선」 출간 기념 무료 강연 & 저자 사인회 (서울 건국대)", "en": "Free talk and book signing: The Curve of Wealth (Konkuk University, Seoul)", "zh": "《财富曲线》出版纪念免费讲座与签售会（首尔建国大学）"}},
     {"date": "2026-12-31", "home": True, "title": {"ko": "「더 플로 2027 세계경제 전망」 세미나 (서울 일지아트홀 · 유튜브 생중계, 19:45)", "en": "The Flow 2027: World Economic Outlook seminar (Ilji Art Hall, Seoul, and YouTube live, 19:45)", "zh": "The Flow 2027 世界经济展望研讨会（首尔 Ilji Art Hall · YouTube直播，19:45）"}, "link": ["news", "event-2026-12-31"]},
-    {"date": "2026-12-15", "title": {"ko": "영문 분기 노트 「Korea Sensor」 첫 호", "en": "First issue of the English quarterly note Korea Sensor", "zh": "英文季度简报 Korea Sensor 首期"}},
-    {"date": "2026-12-24", "home": True, "title": {"ko": "연례 중국 전망 포럼: 2027년 중국 경제 전망, 정책 문장으로 읽는 방향", "en": "Annual China outlook forum: the 2027 outlook for China's economy, read through policy language", "zh": "年度中国展望论坛：2027年中国经济展望——从政策措辞读方向"}},
+    {"date": "2026-12-31", "label": "2026.12", "title": {"ko": "영문 분기 노트 「Korea Sensor」 첫 호", "en": "First issue of the English quarterly note Korea Sensor", "zh": "英文季度简报 Korea Sensor 首期"}},
+    {"date": "2027-12-31", "label": "2027", "title": {"ko": "연례 중국 전망 포럼 (2027년부터 개최)", "en": "Annual China outlook forum (to be held from 2027)", "zh": "年度中国展望论坛（自2027年起举办）"}},
     {"date": "2027-01-15", "home": True, "title": {"ko": "CEO China Roundtable 첫 회 (분기 1회, 초청형)", "en": "CEO China Roundtable: first session (quarterly, by invitation)", "zh": "CEO China Roundtable 首期（每季度一次，邀请制）"}},
     {"date": "2027-03-31", "label": "2027 1Q", "title": {"ko": "중국 학자 특별기고 첫 편", "en": "First special contribution from a Chinese scholar", "zh": "中国学者特约稿首篇"}},
 ]
