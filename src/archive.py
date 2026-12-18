@@ -101,7 +101,14 @@ JUDGMENTS = [
         "invalid": {"ko": "12월 15일 무렵 나오는 관세청 11월 확정 통계에서 반도체를 뺀 대중 수출 증가율이 반도체를 뺀 전체 수출 증가율보다 높으면 이 판단을 거둔다.", "en": "We withdraw this judgment if the final customs data for November, due around 15 December, show exports to China excluding chips growing faster than total exports excluding chips.", "zh": "若12月15日前后公布的关税厅11月确定统计显示，剔除半导体的对华出口增速高于剔除半导体的整体出口，则撤回这一判断。"},
         "review": {"ko": "2026년 12월 15일 무렵 관세청 11월 확정 통계 발표 뒤", "en": "After the final customs data for November, due around 15 December 2026", "zh": "2026年12月15日前后关税厅11月确定统计发布之后"},
         "link": ["focus", "note-2026-11-30"],
-        "status": "open",
+        "status": "hit",
+        # 2026-12-18 원장 확정("두 판단 모두 확정"): 11월 1~25일 실측 기준. 판단 문장은 고치지 않았다.
+        "result": {
+            "ko": "확정: 맞음. 관세청 확정 통계(12월 15일)에서 11월 대중 수출은 154.2%, 전체 수출은 100.3%, 반도체 수출은 262.2% 늘었습니다. 산업통상부 발표 원문으로 잰 11월 1~25일에는 대중 수출 증가액의 92.5%가 반도체였고, 반도체를 뺀 대중 수출은 19.1% 늘어 같은 기간 반도체를 뺀 전체 수출(31.9%)보다 느렸습니다(CSAI 계산). 확정 통계의 공개 자료에는 나라별 품목 금액이 없어 월 전체의 품목별 확정값은 확인하지 못했고, 1~25일 실측을 기준으로 확정했습니다.",
+            "en": "Confirmed: correct. In the final customs data (15 December), November exports to China rose 154.2%, total exports 100.3% and chip exports 262.2%. Measured from the trade ministry's release for 1–25 November, chips made up 92.5% of the increase in exports to China, and exports to China excluding chips rose 19.1%, more slowly than total exports excluding chips over the same days (31.9%; CSAI arithmetic). The public release of the final data gives no product figures by country, so we could not check the final full-month figure by product; the judgment is confirmed on the 1–25 November measurement.",
+            "zh": "确定：判断成立。关税厅确定统计（12月15日）显示，11月对华出口增长154.2%，出口总额增长100.3%，半导体出口增长262.2%。依据产业通商部发布的原始数据测算，11月1日至25日对华出口增量的92.5%来自半导体，剔除半导体的对华出口增长19.1%，低于同期剔除半导体的整体出口（31.9%，CSAI测算）。确定统计的公开资料没有分国别的品类金额，未能核实全月分品类的确定值，本次以1日至25日的实测为准确定。",
+        },
+        "reviewed": "2026-12-18",
     },
     {
         "id": "j-2026-11-15", "date": "2026-11-15",
@@ -110,14 +117,15 @@ JUDGMENTS = [
         "invalid": {"ko": "12월 1일 월간 통계에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출보다 빠르게 늘면 이 판단을 거둔다.", "en": "We withdraw this judgment if the monthly data on 1 December show exports to China excluding chips growing faster than total exports excluding chips.", "zh": "若12月1日的月度统计显示剔除半导体的对华出口增速快于剔除半导体的整体出口，则撤回这一判断。"},
         "review": {"ko": "2026년 12월 1일 통계 발표 뒤", "en": "After the data release on 1 December 2026", "zh": "2026年12月1日统计发布之后"},
         "link": ["focus", "flash-2026-11"],
-        "status": "open",
-        # 2026-12-04 원장 결정: 관세청 11월 확정 통계(12월 15일 무렵)를 본 뒤 확정한다. 그때 status 와 result 를 확정 문구로 바꾼다.
+        "status": "hit",
+        # 2026-12-04 원장 결정: 관세청 11월 확정 통계(12월 15일 무렵)를 본 뒤 확정한다.
+        # 2026-12-18 원장 확정("두 판단 모두 확정"): 11월 1~25일 실측 기준. 판단 문장은 고치지 않았다.
         "result": {
-            "ko": "잠정: 판단을 유지합니다. 산업통상부 발표 원문으로 11월 1~25일을 직접 쟀습니다. 반도체를 뺀 대중 수출은 19.1% 늘어, 같은 기간 반도체를 뺀 전체 수출(31.9%)보다 느렸습니다(CSAI 계산). 26~30일의 대중 반도체 금액은 아직 발표되지 않아, 월 전체는 12월 15일 무렵 나오는 관세청 11월 확정 통계로 확인한 뒤 확정합니다.",
-            "en": "Provisional: the judgment stands. We measured 1–25 November directly from the trade ministry's release: exports to China excluding chips rose 19.1%, more slowly than total exports excluding chips over the same days (31.9%; CSAI arithmetic). Chip exports to China for 26–30 November have not been published, so we will confirm the full month against the final customs data for November, due around 15 December.",
-            "zh": "暂定：维持这一判断。依据产业通商部发布的原始数据，我们直接测算了11月1日至25日：剔除半导体的对华出口增长19.1%，低于同期剔除半导体的整体出口（31.9%，CSAI测算）。26日至30日的对华半导体金额尚未公布，全月情况将以12月15日前后公布的关税厅11月确定统计核实后再作最终评定。",
+            "ko": "확정: 맞음. 무효화 조건에 해당하지 않았습니다. 산업통상부 발표 원문으로 잰 11월 1~25일에 반도체를 뺀 대중 수출은 19.1% 늘어, 같은 기간 반도체를 뺀 전체 수출(31.9%)보다 느렸습니다(CSAI 계산). 중국의 11월 소매판매는 0.5% 느는 데 그쳤습니다. 다만 가격만의 효과는 아니었습니다. 한국은행 통계로 11월 수출물량도 45.0% 늘었습니다. 관세청 확정 통계(12월 15일)의 공개 자료에는 나라별 품목 금액이 없어, 월 전체의 품목별 확정값은 확인하지 못했습니다.",
+            "en": "Confirmed: correct. The invalidation condition was not met. Measured from the trade ministry's release for 1–25 November, exports to China excluding chips rose 19.1%, more slowly than total exports excluding chips over the same days (31.9%; CSAI arithmetic). China's retail sales rose only 0.5% in November. It was not a price effect alone, however: the Bank of Korea's export volume index also rose 45.0% in November. The public release of the final customs data (15 December) gives no product figures by country, so we could not check the final full-month figure by product.",
+            "zh": "确定：判断成立。失效条件未被触发。依据产业通商部发布的原始数据测算，11月1日至25日剔除半导体的对华出口增长19.1%，低于同期剔除半导体的整体出口（31.9%，CSAI测算）。中国11月社会消费品零售总额仅增长0.5%。不过这并非单纯的价格效应：韩国银行统计显示，11月出口数量指数也上升45.0%。关税厅确定统计（12月15日）的公开资料没有分国别的品类金额，因此未能核实全月分品类的确定值。",
         },
-        "reviewed": "2026-12-04",
+        "reviewed": "2026-12-18",
     },
 ]
 
