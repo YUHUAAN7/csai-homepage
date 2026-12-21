@@ -131,8 +131,19 @@ TENDAY = [
                 "制度层面也出现了新的变量。美国参议院于12月20日（当地时间）一致通过一揽子法案，禁止向中国出口和转运先进AI芯片，并要求盟国把半导体制造设备的出口管制提高到美国的水平。法案尚待众议院表决。在中国设有工厂的存储芯片企业，以及向中国销售设备和材料的企业，需要确认哪些品类须经许可及其时间表。中国把扩大内需列为明年任务之首，但中国人民银行12月21日公布的贷款市场报价利率已连续19个月保持不变。仅凭政策预期就把中国需求写进经营计划，为时尚早。"
             ]
         },
-        # 이번 호에는 "judgment" 를 넣지 않았다: 초안의 [판단 제안]에 대한 원장 확인이 없어 빼고 올렸다(2026-12-21).
-        # "example" 의 verdict 는 판단이 아니라 이번 호 요지를 한 구절로 쓴 것이다.
+        # 2026-12-21 원장 확인("판단 그대로 올리세요"): 초안의 [판단 제안]을 고치지 않고 넣었다.
+        "judgment": {
+            "text": {
+                "ko": "12월에도 대중 수출 증가는 중국 내수 회복이 아니라 반도체가 이끌고 있으며, 반도체를 뺀 대중 수출은 반도체를 뺀 전체 수출보다 느리게 는다.",
+                "en": "In December, too, the rise in Korea's exports to China is led by chips, not by a recovery in Chinese domestic demand, and exports to China excluding chips are growing more slowly than total exports excluding chips.",
+                "zh": "12月韩国对华出口的增长同样由半导体带动，而不是中国内需回暖；剔除半导体的对华出口增速低于剔除半导体的整体出口。"
+            },
+            "invalid": {
+                "ko": "2027년 1월 1일 무렵 나오는 산업통상부 12월 수출입 동향에서, 나라별 품목 통계가 나오는 1~25일 기준으로 반도체를 뺀 대중 수출 증가율이 반도체를 뺀 전체 수출 증가율보다 높으면 이 판단을 거둔다.",
+                "en": "We withdraw this judgment if the trade ministry's December figures, due around 1 January 2027, show exports to China excluding chips growing faster than total exports excluding chips over 1–25 December, the days for which product figures by country are published.",
+                "zh": "若2027年1月1日前后公布的产业通商部12月进出口动向显示，按有分国别品类统计的1日至25日计算，剔除半导体的对华出口增速高于剔除半导体的整体出口，则撤回这一判断。"
+            }
+        },
         "example": {
             "stats": [
                 [
@@ -153,9 +164,9 @@ TENDAY = [
                 ]
             ],
             "verdict": {
-                "ko": "늘어난 수출의 약 77%가 반도체",
-                "en": "about 77% of the export gain is chips",
-                "zh": "出口增量约77%来自半导体"
+                "ko": "중국 내수 회복이 아니라 반도체가 이끈 증가",
+                "en": "led by chips, not a recovery in Chinese demand",
+                "zh": "由半导体带动，而非中国内需回暖"
             }
         },
         "exec_q": {
@@ -174,17 +185,17 @@ TENDAY = [
         },
         "next": {
             "ko": [
-                "2027년 1월 1일 무렵 산업통상부 12월 수출입 동향에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출보다 느리게 늘었는지(12월 1~25일 기준)",
+                "2027년 1월 1일 무렵 산업통상부 12월 수출입 동향에서 반도체를 뺀 대중 수출이 반도체를 뺀 전체 수출보다 느리게 늘었는지(12월 1~25일 기준). 이번 판단의 무효화 조건입니다.",
                 "12월 말 무렵 12월 메모리 고정거래가격에서 낸드가 두 달째 내리는지, D램 상승이 이어지는지",
                 "미국 하원의 대중 반도체 수출통제 법안 표결과 대통령 서명, 적용 품목과 시행 시기"
             ],
             "en": [
-                "Around 1 January 2027: whether exports to China excluding chips grew more slowly than total exports excluding chips in the trade ministry's December figures (for 1–25 December)",
+                "Around 1 January 2027: whether exports to China excluding chips grew more slowly than total exports excluding chips in the trade ministry's December figures (for 1–25 December). This is the invalidation condition of this issue's judgment.",
                 "Around the end of December: whether the NAND contract price falls for a second month, and whether the DRAM contract price keeps rising",
                 "The US House vote on the China chip export-control bills, the president's signature, the items covered and the start date"
             ],
             "zh": [
-                "2027年1月1日前后：产业通商部12月进出口动向中，剔除半导体的对华出口增速是否低于剔除半导体的整体出口（按12月1日至25日计算）",
+                "2027年1月1日前后：产业通商部12月进出口动向中，剔除半导体的对华出口增速是否低于剔除半导体的整体出口（按12月1日至25日计算）。这是本期判断的失效条件。",
                 "12月底前后：12月存储芯片合约价中，NAND是否连续第二个月下跌，DRAM是否继续上涨",
                 "美国众议院对华半导体出口管制法案的表决、总统签署情况，以及适用品类和生效时间"
             ]
