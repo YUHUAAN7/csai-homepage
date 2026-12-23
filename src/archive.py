@@ -25,6 +25,12 @@ MONTHLY = [
 # ── 심층보고 (거시경제연구소, 분기) ──────────────────────────────────
 DEEPDIVE = [
     {
+        # 전문 페이지: src/deepdive_page.py (원고 src/deepdive/deepdive-02.md)
+        "id": "deepdive-02", "no": 2, "date": "2026-12-23", "link": ["deepdive-02", ""],
+        "title": {"ko": "반도체 호황을 걷어낸 한국 수출의 진짜 모습", "en": "What Korea's exports look like once the chip boom is stripped out", "zh": "剔除半导体热潮后韩国出口的真实面貌"},
+        "note": {"ko": "11월 수출 증가액의 4분의 3이 반도체입니다. 반도체와 자동차를 걷어낸 산업별 모습, 중국과의 경쟁, 공급망, 지정학 위험을 살폈습니다. 전문을 무료로 공개합니다.", "en": "Three-quarters of November's export gain was chips. What is left without chips and cars, competition with China, supply chains and geopolitical exposure. Full text open to all in Korean, with key points in English.", "zh": "11月出口增量的四分之三来自半导体。本报告考察剔除半导体与汽车后的各产业、与中国的竞争、供应链与地缘政治风险。韩文全文免费公开，附中文要点。"},
+    },
+    {
         "id": "deepdive-01", "no": 1, "date": "2026-11",
         "title": {"ko": "반도체·DRAM 공급망", "en": "Semiconductor and DRAM supply chain", "zh": "半导体与DRAM供应链"},
         "note": {"ko": "전문은 문의로 제공합니다.", "en": "Full report available on inquiry.", "zh": "全文可通过咨询获取。"},
@@ -34,9 +40,9 @@ DEEPDIVE = [
 
 # 다음 심층보고 안내(발행되면 DEEPDIVE 에 항목을 추가하고 이 문구를 다음 호로 바꾼다. 비우면 안내 상자를 숨긴다)
 DEEPDIVE_NEXT = {
-    "ko": "다음 심층보고는 2026년 12월 넷째 주에 발행합니다. 주제는 ‘반도체 호황을 걷어낸 한국 수출의 진짜 모습’입니다. 미래 금융(디지털 위안화·토큰증권·탄소시장)도 심층보고 주제로 다룹니다.",
-    "en": "The next in-depth report will be published in the fourth week of December 2026, on what Korea's exports look like once the chip boom is stripped out. Future finance (the digital yuan, tokenised securities and carbon markets) is also among our in-depth topics.",
-    "zh": "下一期深度报告将于2026年12月第四周发布，主题是“剔除半导体热潮后韩国出口的真实面貌”。未来金融（数字人民币、代币化证券、碳市场）也是深度报告的主题。",
+    "ko": "미래 금융(디지털 위안화·토큰증권·탄소시장)도 심층보고 주제로 다룹니다.",
+    "en": "Future finance (the digital yuan, tokenised securities and carbon markets) is also among our in-depth topics.",
+    "zh": "未来金融（数字人民币、代币化证券、碳市场）也是深度报告的主题。",
 }
 
 # ── CSAI 연구보고서 (연구·분석 > 연구보고서) ─────────────────────────
@@ -141,6 +147,7 @@ JUDGMENTS = [
 
 # ── 연구원 소식 (뉴스·자료) ───────────────────────────────────────────
 NOTICES = [
+    {"date": "2026-12-23", "title": {"ko": "심층보고 No.2 「반도체 호황을 걷어낸 한국 수출의 진짜 모습」 발행", "en": "Deep Dive No. 2 published: What Korea's Exports Look Like Once the Chip Boom Is Stripped Out", "zh": "深度报告第2号《剔除半导体热潮后韩国出口的真实面貌》发布"}, "link": ["deepdive-02", ""]},
     {"date": "2026-11-18", "title": {"ko": "「부의 곡선」 출간 기념 무료 강연 & 저자 사인회 (11월 22일, 건국대)", "en": "Free talk and book signing for The Curve of Wealth (22 Nov, Konkuk University)", "zh": "《财富曲线》出版纪念免费讲座与签售会（11月22日，建国大学）"}},
     {"date": "2026-12-04", "title": {"ko": "「더 플로 2027 세계경제 전망」 세미나 참석 신청 안내 (12월 31일, 일지아트홀 · 유튜브 생중계)", "en": "Registration open: The Flow 2027 World Economic Outlook seminar (31 Dec, Ilji Art Hall and YouTube live)", "zh": "The Flow 2027 世界经济展望研讨会开始报名（12月31日，Ilji Art Hall · YouTube直播）"}, "link": ["news", "event-2026-12-31"]},
     {"date": "2026-12-18", "title": {"ko": "연례 중국 전망 포럼은 2027년부터 엽니다. 올해 전망은 12월 31일 「더 플로 2027」 세미나에서 다룹니다", "en": "The annual China outlook forum will be held from 2027; this year's outlook is covered at The Flow 2027 seminar on 31 December", "zh": "年度中国展望论坛自2027年起举办；今年的展望并入12月31日的 The Flow 2027 研讨会"}, "link": ["news", "event-2026-12-31"]},

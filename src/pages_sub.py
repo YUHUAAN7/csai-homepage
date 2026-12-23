@@ -314,9 +314,9 @@ def tenday_notes():
 def focus():
     C.slug = "focus"
     title = L("거시경제연구소", "China Economy Focus", "宏观经济研究所")
-    lede = L("거시경제연구소는 CSAI의 콘텐츠 채널입니다. 월간 「중국경제포커스」와 영상으로 중국 경제의 흐름을 전하고, 한국 무역 통계가 나오는 매월 1일·11일·21일에는 「열흘 노트」를 냅니다. 심층보고는 준비하고 있습니다.",
-             "China Economy Focus is the content channel of CSAI's Macroeconomic Institute (거시경제연구소). It covers China's economy through a monthly issue and video, and publishes the Ten-Day Note on the 1st, 11th and 21st of each month, when Korea's trade data come out. Deep dives are in preparation.",
-             "宏观经济研究所是CSAI的内容频道，通过月刊《中国经济聚焦》与视频传递中国经济动向，并在每月1日、11日、21日韩国贸易统计发布之际推出《旬报》。深度报告正在筹备中。")
+    lede = L("거시경제연구소는 CSAI의 콘텐츠 채널입니다. 월간 「중국경제포커스」와 영상으로 중국 경제의 흐름을 전하고, 한국 무역 통계가 나오는 매월 1일·11일·21일에는 「열흘 노트」를 냅니다. 심층보고는 분기마다 냅니다.",
+             "China Economy Focus is the content channel of CSAI's Macroeconomic Institute (거시경제연구소). It covers China's economy through a monthly issue and video, and publishes the Ten-Day Note on the 1st, 11th and 21st of each month, when Korea's trade data come out. Deep dives come out quarterly.",
+             "宏观经济研究所是CSAI的内容频道，通过月刊《中国经济聚焦》与视频传递中国经济动向，并在每月1日、11日、21日韩国贸易统计发布之际推出《旬报》。深度报告每季度发布。")
     b = page_hero("focus", "CHINA ECONOMY FOCUS", title, lede)
     pillars = [(L("거시", "Macro", "宏观"), L("성장률, 물가, 사회융자총량, 통화·재정 정책", "Growth, prices, total social financing, monetary and fiscal policy", "增长、物价、社会融资规模、货币与财政政策")),
                (L("산업분석", "Industry", "产业分析"), L("신에너지, 반도체, 플랫폼, 부동산", "New energy, semiconductors, platforms, property", "新能源、半导体、平台经济、房地产")),

@@ -471,7 +471,8 @@ def asset_lists():
     """판단·데이터·접근: 지금 하는 것 / 준비하는 것."""
     return [
         ([L("연구소장's Insight의 판단·한마디", "Judgments in Director's Insight", "“所长观点”中的判断与短评"),
-          L("심층보고 No.1 (반도체·DRAM 공급망)", "Deep Dive No. 1 (semiconductor and DRAM supply chain)", "深度报告第1号（半导体与DRAM供应链）")],
+          L("심층보고 No.1 (반도체·DRAM 공급망)", "Deep Dive No. 1 (semiconductor and DRAM supply chain)", "深度报告第1号（半导体与DRAM供应链）"),
+          L("심층보고 No.2 (반도체를 뺀 한국 수출)", "Deep Dive No. 2 (Korea's exports excluding chips)", "深度报告第2号（剔除半导体的韩国出口）")],
          [L("공개 성적표 페이지", "Public scorecard page", "公开成绩单页面"), L("시나리오별 확률 표기", "Probabilities for each scenario", "各情景的概率标注")]),
         ([L("「연구실 데이터」 코너 — 예: 반도체 수입 증가의 88%는 가격 효과", "“Lab Data” column — e.g. 88% of the rise in semiconductor imports was a price effect", "“研究室数据”栏目——例：半导体进口增长的88%来自价格效应"),
           L("「한국 기업 중국 체감지수」 설문 시작", "Korea Corporate China Sentiment Index — survey under way", "“韩国企业对华景气指数”调查已启动")],

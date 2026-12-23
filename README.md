@@ -46,7 +46,7 @@ https://www.csai.re.kr 의 소스입니다. GitHub Pages로 배포됩니다.
 | 메뉴 | 자료 파일 · 목록 |
 | --- | --- |
 | 거시경제연구소 > 월간 「중국경제포커스」 | `src/archive.py`의 `MONTHLY` (PDF는 `https://chinamacro.kr/issues/YYYY-MM.pdf` 고정 규칙) |
-| 거시경제연구소 > 심층보고 | `src/archive.py`의 `DEEPDIVE`, 다음 호 안내 `DEEPDIVE_NEXT` |
+| 거시경제연구소 > 심층보고 | `src/archive.py`의 `DEEPDIVE`, 다음 호 안내 `DEEPDIVE_NEXT`. 전문을 공개하는 호는 `src/deepdive_page.py`의 `DEEP`과 `src/deepdive/`의 원고, `src/build.py`의 `PAGES` |
 | 거시경제연구소 > Flash · 열흘 노트 | `src/tenday.py`의 `TENDAY` |
 | 영상 해설 | `src/episodes.py`의 `EPISODES` |
 | 연구·분석 > 연구보고서 | `src/archive.py`의 `REPORTS`(CSAI 보고서), `WRITINGS`(칼럼·기고·외부 보고서) |
@@ -76,7 +76,7 @@ https://www.csai.re.kr 의 소스입니다. GitHub Pages로 배포됩니다.
 
 - 연구원 소개: 전문가 프로필 (주소는 공개하지 않음)
 - 연구·분석: CSAI 신규 보고서, 지표별 데이터 페이지
-- 거시경제연구소: 심층보고 (Flash는 「열흘 노트」로 발행 중 — 매월 1일·11일·21일, 통계 발표일에 맞춤)
+- 거시경제연구소: 다음 심층보고 (No.2는 전문 페이지로 발행. Flash는 「열흘 노트」로 발행 중 — 매월 1일·11일·21일, 통계 발표일에 맞춤)
 - 기업 자문: 주제별 사례 / 교육: 과정·일정·강사진 / 글로벌 협력: 협력기관·전문가·행사 일정, 영문 「Korea Sensor」
 - 뉴스·자료: 연구원 소식, 판단 기록(공개 성적표)
 - 개인정보 처리방침·이용약관 정식 문안
